@@ -3,9 +3,10 @@ import Layout from '../../layouts/Layout.astro';
 import PageHero from '../../components/PageHero.astro';
 import PageSearch from '../../components/PageSearch.astro';
 import { ArrowLeft, MessageSquare } from '@lucide/astro';
-import { HANDICAP_LEVELS, TAG_LABELS, type HandicapTag } from '../../lib/handicaps';
+import { getHandicapLevels, TAG_LABELS, type HandicapTag } from '../../lib/handicaps';
 
-const allHandicaps = HANDICAP_LEVELS.flatMap((l) => l.handicaps);
+const levels = await getHandicapLevels();
+const allHandicaps = levels.flatMap((l) => l.handicaps);
 const total = allHandicaps.length;
 
 // Full class strings so Tailwind picks them up. `active` applies when the filter button is pressed.
@@ -15,6 +16,7 @@ const tagStyles: Record<HandicapTag, { chip: string; dot: string; active: string
   silly: { chip: 'bg-yellow-100 text-yellow-800', dot: 'bg-yellow-400', active: 'aria-pressed:bg-yellow-500 aria-pressed:border-yellow-500' },
   communication: { chip: 'bg-violet-100 text-violet-800', dot: 'bg-violet-500', active: 'aria-pressed:bg-violet-600 aria-pressed:border-violet-600' },
   teamspirit: { chip: 'bg-orange-100 text-orange-800', dot: 'bg-orange-500', active: 'aria-pressed:bg-orange-600 aria-pressed:border-orange-600' },
+  mindful: { chip: 'bg-teal-100 text-teal-800', dot: 'bg-teal-500', active: 'aria-pressed:bg-teal-600 aria-pressed:border-teal-600' },
   booster: { chip: 'bg-green-100 text-green-800', dot: 'bg-green-500', active: 'aria-pressed:bg-green-600 aria-pressed:border-green-600' },
   fundamentals: { chip: 'bg-indigo-100 text-indigo-800', dot: 'bg-indigo-500', active: 'aria-pressed:bg-indigo-600 aria-pressed:border-indigo-600' },
   gameplay: { chip: 'bg-slate-100 text-slate-700', dot: 'bg-ocean-500', active: 'aria-pressed:bg-ocean-600 aria-pressed:border-ocean-600' },
@@ -69,7 +71,7 @@ const levelStyles: Record<number, { border: string; bg: string; text: string }> 
       <!-- Level jump nav -->
       <h2 class="text-xs font-semibold uppercase tracking-wide text-ocean-500 mb-2">Jump to level</h2>
       <nav aria-label="Jump to level" class="flex flex-wrap gap-2 mb-6">
-        {HANDICAP_LEVELS.map(({ level, handicaps }) => (
+        {levels.map(({ level, handicaps }) => (
           <a
             href={`#level-${level}`}
             data-level-link={level}
@@ -107,7 +109,7 @@ const levelStyles: Record<number, { border: string; bg: string; text: string }> 
       <PageSearch label="Search handicaps" items="[data-tag]" groups="[data-level]" class="mb-12" />
 
       <div class="space-y-14">
-        {HANDICAP_LEVELS.map(({ level, name, description, handicaps }) => (
+        {levels.map(({ level, name, description, handicaps }) => (
           <div id={`level-${level}`} data-level={level} class="scroll-mt-24">
             <div class="flex items-center gap-3 mb-3">
               <span class={`w-10 h-10 ${levelStyles[level].bg} ${levelStyles[level].text} rounded-full flex items-center justify-center font-display font-bold shrink-0`}>{level}</span>

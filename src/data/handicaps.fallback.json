@@ -1,0 +1,864 @@
+{
+ "handicaps": [
+  {
+   "code": "1-1",
+   "level": 1,
+   "text": "First serve each rotation: guess an opponent's hidden talent - they confirm or deny.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-2",
+   "level": 1,
+   "text": "First serve each rotation: share a fun fact about yourself.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-3",
+   "level": 1,
+   "text": "First serve each rotation: compliment an opponent.",
+   "type": "banter",
+   "teamSizes": []
+  },
+  {
+   "code": "1-4",
+   "level": 1,
+   "text": "First serve each rotation: ask an opponent a get-to-know-you question.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-5",
+   "level": 1,
+   "text": "First serve each rotation: share an embarrassing fact about yourself.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-6",
+   "level": 1,
+   "text": "First serve each rotation: reveal a guilty pleasure TV show or song.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-7",
+   "level": 1,
+   "text": "First serve each rotation: ask an opponent a 'would you rather' question.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-8",
+   "level": 1,
+   "text": "First serve each rotation: share your hottest food take.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-9",
+   "level": 1,
+   "text": "Everyone must yell their own name before playing the ball.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-10",
+   "level": 1,
+   "text": "First serve each rotation: tell an opponent what they'd be famous for.",
+   "type": "icebreaker",
+   "teamSizes": []
+  },
+  {
+   "code": "1-11",
+   "level": 1,
+   "text": "First serve each rotation: offer an opponent unsolicited coaching advice.",
+   "type": "banter",
+   "teamSizes": []
+  },
+  {
+   "code": "1-12",
+   "level": 1,
+   "text": "First serve each rotation: do your best impression of someone on the court.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-13",
+   "level": 1,
+   "text": "First serve each rotation: insult an opponent.",
+   "type": "banter",
+   "teamSizes": []
+  },
+  {
+   "code": "1-14",
+   "level": 1,
+   "text": "First serve each rotation: dramatic slow-motion wind-up.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-15",
+   "level": 1,
+   "text": "For each of your subsequent serves, yell the score in a higher tone than the last.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-16",
+   "level": 1,
+   "text": "For each of your subsequent serves, yell the score in a lower tone than the last.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-17",
+   "level": 1,
+   "text": "Royal Court: Players must address their teammates as ‘Your Majesty’ for the entire game.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-18",
+   "level": 1,
+   "text": "First serve each rotation: make a sound effect as you serve.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-19",
+   "level": 1,
+   "text": "First serve each rotation: tell your worst joke. If anyone laughs, earn a point.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-20",
+   "level": 1,
+   "text": "First serve each rotation: deliver a movie quote before serving.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-21",
+   "level": 1,
+   "text": "First serve each rotation: give the ball a pep talk before serving.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-22",
+   "level": 1,
+   "text": "First serve each rotation: sing a line from a song.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-23",
+   "level": 1,
+   "text": "All players must talk in an accent for the entire game.",
+   "type": "silly",
+   "teamSizes": []
+  },
+  {
+   "code": "1-24",
+   "level": 1,
+   "text": "Your server is not allowed to talk until they are out of the server position.",
+   "type": "communication",
+   "teamSizes": []
+  },
+  {
+   "code": "1-25",
+   "level": 1,
+   "text": "Your setter is not allowed to talk until they are out of the setter position.",
+   "type": "communication",
+   "teamSizes": []
+  },
+  {
+   "code": "1-26",
+   "level": 1,
+   "text": "Everyone must announce what they're about to do before they do it.",
+   "type": "communication",
+   "teamSizes": []
+  },
+  {
+   "code": "1-27",
+   "level": 1,
+   "text": "Pick a team catchphrase and yell it before your serve.",
+   "type": "teamspirit",
+   "teamSizes": []
+  },
+  {
+   "code": "1-28",
+   "level": 1,
+   "text": "Publicist: After a teammate makes a great play, another teammate must announce why everyone should be impressed.",
+   "type": "teamspirit",
+   "teamSizes": []
+  },
+  {
+   "code": "1-29",
+   "level": 1,
+   "text": "Server gets a free re-serve if the serve lands out.",
+   "type": "booster",
+   "teamSizes": []
+  },
+  {
+   "code": "1-30",
+   "level": 1,
+   "text": "Free re-serve if the serve hits the net (let rule)",
+   "type": "booster",
+   "teamSizes": []
+  },
+  {
+   "code": "1-31",
+   "level": 1,
+   "text": "Serve errors don't count. Side-out but no point awarded to opponent.",
+   "type": "booster",
+   "teamSizes": []
+  },
+  {
+   "code": "1-32",
+   "level": 1,
+   "text": "A player may yell 'Corona' before a 4th touch to keep the ball alive.",
+   "type": "booster",
+   "teamSizes": []
+  },
+  {
+   "code": "1-33",
+   "level": 1,
+   "text": "Your team gets 4 touches instead of 3 for the entire game.",
+   "type": "booster",
+   "teamSizes": []
+  },
+  {
+   "code": "1-34",
+   "level": 1,
+   "text": "Start with a 5-point head start",
+   "type": "booster",
+   "teamSizes": []
+  },
+  {
+   "code": "1-35",
+   "level": 1,
+   "text": "Confusion Replay - if the ball drops untouched or two players collide going for it, call a replay.",
+   "type": "booster",
+   "teamSizes": []
+  },
+  {
+   "code": "2-1",
+   "level": 2,
+   "text": "Every ball crossing the net must be called 'in' or 'out' by your team.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-2",
+   "level": 2,
+   "text": "Server must call the score loudly before each serve.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-3",
+   "level": 2,
+   "text": "Everyone on your team must repeat the score back after the server calls it.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-4",
+   "level": 2,
+   "text": "Customer Support: When the setter needs help, they must yell, ‘Your call is very important to us!’",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-5",
+   "level": 2,
+   "text": "All passes require an audible \"mine\" or \"got it.\"",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-6",
+   "level": 2,
+   "text": "Seam Negotiation: Before serve receive, adjacent passers must loudly and politely negotiate who owns the seam.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-7",
+   "level": 2,
+   "text": "Your team must count your touches out loud. \"ONE. TWO. THREE.\"",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-8",
+   "level": 2,
+   "text": "GPS Setter: The setter must announce their location before every serve, such as ‘Setter front-left!’",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-9",
+   "level": 2,
+   "text": "The server cannot serve to the same player twice in a row.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-10",
+   "level": 2,
+   "text": "All players on the team must rotate positions after each side-out.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-11",
+   "level": 2,
+   "text": "EVERY serve, the server must call out the name of the player they are serving to before making contact.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-12",
+   "level": 2,
+   "text": "Setter must call their target's name before setting.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-13",
+   "level": 2,
+   "text": "Up to 3x per game, your opponent can call for an extra rotation before their serve.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-14",
+   "level": 2,
+   "text": "Server must call which side of the court (left or right) they are serving to before serving.",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-15",
+   "level": 2,
+   "text": "Your team must rotate every point, not just on side-out.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-28",
+   "level": 2,
+   "text": "Uno: At game point, your server must yell 'UNO!' before serving. Forget, and your team loses 2 points.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-29",
+   "level": 2,
+   "text": "Jeopardy: Every call must be phrased as a question, like 'Is it mine?' or 'What is out?'",
+   "type": "fundamentals",
+   "teamSizes": []
+  },
+  {
+   "code": "2-16",
+   "level": 2,
+   "text": "All serves must land in the BACK half of the opponent's court.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-17",
+   "level": 2,
+   "text": "All sets must be bump sets - no hand setting allowed.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-18",
+   "level": 2,
+   "text": "Up to 3x per game, your opponent can arrange your team in beer pong formation (play button, straight line, etc) before their serve.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-19",
+   "level": 2,
+   "text": "Only your setter is allowed to talk until they are out of the setter position.",
+   "type": "gameplay",
+   "teamSizes": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "code": "2-20",
+   "level": 2,
+   "text": "Up to 3x per game, your opponent can freeze one of your players before their serve. That player cannot move until a teammate touches the ball.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-21",
+   "level": 2,
+   "text": "All blocks must be performed by female players only.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-22",
+   "level": 2,
+   "text": "Committee Decision: Your team votes on which opponent to serve to. The server must call out that player's name and serve to them.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-23",
+   "level": 2,
+   "text": "Server must call which third (left, right, middle) of the court they are serving to before serving.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-24",
+   "level": 2,
+   "text": "Up to 2x per game, your opponent can name two of your players who must stay within arm's reach of each other for the whole rally.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-25",
+   "level": 2,
+   "text": "Mandatory Approach: A player sending over an attack must begin behind the attack line before approaching.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "2-26",
+   "level": 2,
+   "text": "One player (chosen by your team) must play the entire game in the back row only.",
+   "type": "gameplay",
+   "teamSizes": [
+    3,
+    4
+   ]
+  },
+  {
+   "code": "2-27",
+   "level": 2,
+   "text": "First serve each rotation must be a sky ball.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-1",
+   "level": 3,
+   "text": "All attacks (overhand hits) must go cross-court - no line shots allowed.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-2",
+   "level": 3,
+   "text": "All serves must land in the FRONT half of the opponent's court.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-3",
+   "level": 3,
+   "text": "The tallest player on your team cannot jump for blocks or attacks.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-4",
+   "level": 3,
+   "text": "Opposing team picks which half your serves must land in. front/back OR left/right",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-5",
+   "level": 3,
+   "text": "Cry Wolf: The designated setter must yell ‘HELP!’ every time the ball comes toward them, whether they intend to take first contact or not.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-6",
+   "level": 3,
+   "text": "The opposing team chooses one of your players to be the server the entire game.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-7",
+   "level": 3,
+   "text": "Your team must designate one player who is not your primary setter to set every ball for the entire game.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-8",
+   "level": 3,
+   "text": "All attacks (hard overhand hits) must be performed by a female player.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-9",
+   "level": 3,
+   "text": "One of your male players, chosen by the opposing team, is not allowed to jump for the entire game.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-10",
+   "level": 3,
+   "text": "The opposing team designates your strongest hitter, who must then play defense for the entire game.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-11",
+   "level": 3,
+   "text": "Secret Setter: The designated setter must change every rotation, but the team cannot announce who it is.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-24",
+   "level": 3,
+   "text": "Hut, Hut, Hike: First serve each rotation, your setter hikes the ball between their legs to the server, who must hit it over - no catching.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-25",
+   "level": 3,
+   "text": "Freeze Frame: After you touch the ball, freeze in place until someone else touches it.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-12",
+   "level": 3,
+   "text": "No Return to Sender: The player who makes first contact cannot send the ball over the net during that rally.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-13",
+   "level": 3,
+   "text": "All serves from your team must be underhand.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-14",
+   "level": 3,
+   "text": "Players cannot use the same type of serve twice in a row (must alternate underhand, overhand, jump serve, etc.).",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-15",
+   "level": 3,
+   "text": "The second touch must always be made by your designated setter.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-16",
+   "level": 3,
+   "text": "All attacks (overhand swings) must go to the BACK half of the opponent's court - no short shots.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-17",
+   "level": 3,
+   "text": "Your team must alternate which side of the court attacks come from (left side attack, then right side attack, etc.).",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-26",
+   "level": 3,
+   "text": "Red Rover: Up to 3x per game, opponents chant 'Red Rover, send [name] right over!' and that player plays one rally for them.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-27",
+   "level": 3,
+   "text": "Secret Service: 3x per game, opponents pick your President, who can't touch the ball. If the ball hits the President, you lose the point.",
+   "type": "gameplay",
+   "teamSizes": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "code": "3-28",
+   "level": 3,
+   "text": "Hide and Seek: Up to 3x per game, opponents pick a seeker, who must face the back of the court and count to 5 out loud before playing.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-33",
+   "level": 3,
+   "text": "Sardines: Up to 3x per game, opponents pick a corner. Your whole team must start the rally squeezed into it.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-18",
+   "level": 3,
+   "text": "Your team cannot block at the net. All players must stay behind the attack line on defense.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-19",
+   "level": 3,
+   "text": "All attacks must go to the FRONT half of the opponent's court - no long shots.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-20",
+   "level": 3,
+   "text": "Serve with your non-dominant hand.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-21",
+   "level": 3,
+   "text": "Receiver Must Finish: The player who makes first contact must also make the third contact that sends the ball over.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-22",
+   "level": 3,
+   "text": "No attack may travel in a straight line. Everything must be an off-speed shot with visible arc.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-23",
+   "level": 3,
+   "text": "Every serve, serve backwards or with eyes closed.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-29",
+   "level": 3,
+   "text": "Penalty Kick: First serve each rotation must be kicked over the net.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-30",
+   "level": 3,
+   "text": "T-Rex: Opponents pick one of your players, who must keep their elbows tucked to their sides all game.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "3-31",
+   "level": 3,
+   "text": "Tag, You're It: Opponents pick who's It. It must touch the ball every possession, and tags a new It each time you score.",
+   "type": "gameplay",
+   "teamSizes": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "code": "4-1",
+   "level": 4,
+   "text": "Your team is not allowed to have any front-row players attack the ball.",
+   "type": "gameplay",
+   "teamSizes": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "code": "4-2",
+   "level": 4,
+   "text": "Male players cannot attack balls above the height of the net.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-3",
+   "level": 4,
+   "text": "All of your team's hits over the net must be with a closed fist (a 'dink' or 'knuckles').",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-4",
+   "level": 4,
+   "text": "Only one of your players can play the ball in the FRONT half of the court.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-5",
+   "level": 4,
+   "text": "Only one of your players can play the ball in the BACK half of the court.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-6",
+   "level": 4,
+   "text": "ALL serves must be a sky ball.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-7",
+   "level": 4,
+   "text": "All attacks must be pokes or roll shots - no hard spikes.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-8",
+   "level": 4,
+   "text": "No player on your team is allowed to jump.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-9",
+   "level": 4,
+   "text": "Your team's designated setter is not allowed to cross in front of the 10-foot line.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-10",
+   "level": 4,
+   "text": "All serves must be underhand jump serves.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-11",
+   "level": 4,
+   "text": "No overhand contact at all. Bumps and body only.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-12",
+   "level": 4,
+   "text": "Your team is only allowed two touches to get the ball back over the net.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-13",
+   "level": 4,
+   "text": "Same-Player Ban: No player may contact the ball twice during the same possession.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-23",
+   "level": 4,
+   "text": "Hut, Hut, Hike: Every serve, your setter hikes the ball between their legs to the server, who must hit it over - no catching.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-14",
+   "level": 4,
+   "text": "All attacks must land within 3 feet of the sidelines - no middle shots.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-15",
+   "level": 4,
+   "text": "Your team must set every ball backwards (setter facing away from target).",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-16",
+   "level": 4,
+   "text": "All sets must be with one hand.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-17",
+   "level": 4,
+   "text": "All attacks must be one-handed and off your non-dominant hand.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-18",
+   "level": 4,
+   "text": "All overhand sets must be directed to the antenna (extreme angle sets only).",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-19",
+   "level": 4,
+   "text": "Opponent’s Playbook: Before each rally, the opposing team chooses the required contact sequence, such as Player A → Player B → Player C.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-20",
+   "level": 4,
+   "text": "One of your three hits must be without using your hands.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-21",
+   "level": 4,
+   "text": "All players on your team must jump when contacting the ball.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-22",
+   "level": 4,
+   "text": "No Repeat Contact Type: The team cannot use the same contact type twice during one possession—for example, two forearm passes.",
+   "type": "gameplay",
+   "teamSizes": []
+  },
+  {
+   "code": "4-24",
+   "level": 4,
+   "text": "Penalty Kick: Every serve must be kicked over the net.",
+   "type": "gameplay",
+   "teamSizes": []
+  }
+ ]
+}

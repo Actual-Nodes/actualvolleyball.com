@@ -4,7 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import PageHero from '../../components/PageHero.astro';
 import { Shuffle as ShuffleIcon, Layers, BookOpen, Sparkles, Dices, Users, Scale, TrendingUp, Check, ArrowRight, MapPin, Gift } from '@lucide/astro';
 import { getDayFromName, getRegistrationData } from '../../lib/registration';
-import { HANDICAP_LEVELS } from '../../lib/handicaps';
+import { getHandicapLevels } from '../../lib/handicaps';
 
 const { regCards } = await getRegistrationData({ preferredSeasonId: UPCOMING_SEASON_ID });
 
@@ -17,7 +17,7 @@ const shuffleOpen = regCards.some(card => card.isOpen && days.some(day =>
 const nightsLabel = days.map((d) => `${DAY_FULL_LABEL[d] ?? d}s`).join(' & ');
 // One night: land on its form. More than one: let them pick.
 const registerUrl = days.length === 1 ? registrationPageUrlForDay(days[0]) : REGISTRATION_PAGE_URL;
-const handicapCount = HANDICAP_LEVELS.reduce((sum, l) => sum + l.handicaps.length, 0);
+const handicapCount = (await getHandicapLevels()).reduce((sum, l) => sum + l.handicaps.length, 0);
 ---
 
 <Layout title="Shuffle League | Matt's Volleyball" description="Learn about the Shuffle league format at Matt's Volleyball. Sign up solo, get balanced teams every night, and play through the Level Up handicaps, plus free prize raffles every night.">
