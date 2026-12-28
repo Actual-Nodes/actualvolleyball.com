@@ -1,0 +1,886 @@
+{
+ "sections": [
+  {
+   "slug": "the-game",
+   "title": "Regular-season matches",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "Start at the scheduled time or as soon as the previous match clears the court. The first team with its full roster on the court chooses serve or side. If both teams are ready at the same time, or neither has a full roster, play rock, paper, scissors to decide who chooses."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Match time limit.",
+       "bold": true
+      },
+      {
+       "text": " Plan on one hour per match. A 6:30 PM match normally ends at 7:30 PM. If a match is allowed to run late, all later matches that night get the same flexibility. When time is called, record the current score, even for an unfinished set. If the score is tied, record a tie."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Short a player?",
+       "bold": true
+      },
+      {
+       "text": " There’s no minimum team size as long as you meet the "
+      },
+      {
+       "text": "on-court requirement for your format",
+       "href": "#female-rotation-requirement"
+      },
+      {
+       "text": ". If you can’t meet it at game time, talk with the other captain before declaring a forfeit. For example, both captains can agree to let three men start while a woman on their team is on the way."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "The first team to "
+      },
+      {
+       "text": "21 points",
+       "bold": true
+      },
+      {
+       "text": " wins the set. A 21–20 score counts as a win. Two sets win the match. During the regular season, play all three sets even if one team wins the first two, as time allows."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "In the "
+      },
+      {
+       "text": "3rd set",
+       "bold": true
+      },
+      {
+       "text": ", teams switch sides of the court as soon as either team reaches "
+      },
+      {
+       "text": "11 points",
+       "bold": true
+      },
+      {
+       "text": ". The orientation of the courts can put the setting sun directly in one team’s eyes, and stadium lights can create a similar disadvantage after sunset. Switching sides helps both teams share those conditions more fairly."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Each team is permitted "
+      },
+      {
+       "text": "1 thirty-second team time-out per set",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Take no more than "
+      },
+      {
+       "text": "2 minutes",
+       "bold": true
+      },
+      {
+       "text": " between sets. Stay by the court so both teams can start the next set on time."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Every rally is worth one point. If the receiving team wins the rally, it also gets the serve."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Games are self-reffed, and you must keep your own score."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "the-serve",
+   "title": "The Serve",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "The service zone includes the full width of the rear boundary line. The server may move freely within the service zone. At the moment of the service hit or takeoff for a jump service, the server must be completely in the service zone and not touching the court (end line included)."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Be considerate when serving near the corner lights.",
+       "bold": true
+      },
+      {
+       "text": " Do not serve from directly under a light. Move to another spot within the service zone so the receiving team can see the ball without looking directly into the glare."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Net serve is in play.",
+       "bold": true
+      },
+      {
+       "text": " A served ball that hits the net does not result in the service team losing its serve. The net serve is considered in-play, unless 1) it does not continue over the net or 2) lands outside the opposing team's court-side untouched by the opposing team."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "spiking-blocking",
+   "title": "Spiking & Blocking",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "The receiving team is "
+      },
+      {
+       "text": "not allowed to block or spike a served ball",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "A spiker must contact the ball on his/her own side of the net, but may in the course of the follow through reach over (but not touch) the net."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "The team that has affected the block shall have the right to three more contacts, with the blocker having the right to make the first of the three allowable hits."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "net-play",
+   "title": "Net Play",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "A ball hit into the net may still be kept in play (up to 3 hits) provided that a player does not make contact with the net."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Players may not touch the net.",
+       "bold": true
+      },
+      {
+       "text": " If 2 opposing players touch the net simultaneously, the ball is declared dead and the point is replayed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "legal-play",
+   "title": "Legal Play",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "You can use any part of your body.",
+       "bold": true
+      },
+      {
+       "text": " New to sand volleyball? You are allowed to play the ball off "
+      },
+      {
+       "text": "any part of your body",
+       "bold": true
+      },
+      {
+       "text": ", not just your hands and arms. Feet, legs, head, chest, whatever it takes to keep the rally alive is legal, as long as the ball rebounds cleanly."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "The ball must be returned over the net in "
+      },
+      {
+       "text": "3 hits or less",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "It is legal to contact the ball with "
+      },
+      {
+       "text": "any part of the body",
+       "bold": true
+      },
+      {
+       "text": " as long as the ball rebounds immediately. It may not \"lay\" against the body. If a player touches the ball or the ball touches a player, it is considered as a play on the ball. Except in the following case: A ball touching the body more than once in succession is legal when played off a hard-driven spiked ball, or blocked and played again by the blocker."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "If 2 players on the same team contact the ball simultaneously, it counts as "
+      },
+      {
+       "text": "one",
+       "bold": true
+      },
+      {
+       "text": " contact, and any player may play the ball."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "One may play the ball twice during a volley, but not twice in succession, "
+      },
+      {
+       "text": "unless played directly off a block",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "When a ball touches a boundary line, it is considered "
+      },
+      {
+       "text": "in play",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "illegal-play",
+   "title": "Illegal Play",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "Players are not permitted to scoop, hold, and lift or push the ball. "
+      },
+      {
+       "text": "The ball may never be contacted with an open-hand underhanded motion.",
+       "bold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "extra-rules-for-competitive-divisions",
+   "title": "Extra Rules for Competitive Divisions",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "No open-handed receiving",
+       "bold": true
+      },
+      {
+       "text": " (fingertips), except on hard-driven balls. The motion should be REACTIONARY."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Hand sets must be "
+      },
+      {
+       "text": "clean, with little or no rotation",
+       "bold": true
+      },
+      {
+       "text": " on the ball. Elbows should be extending out when you contact the ball."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "No overhand sets over the net.",
+       "bold": true
+      },
+      {
+       "text": " Hand sets must be directed to a teammate; you cannot send an overhand set across the net regardless of shoulder alignment."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "No open-handed tipping, dinking, or dunking.",
+       "bold": true
+      },
+      {
+       "text": " Players who contact the ball with one hand and are putting the ball over the net must cleanly hit with the heel or palm of hand (a roll shot), with straight, locked fingers and a locked wrist (a cobra), knurled fingers (a camel toe), or with the back of the hand (locked wrist and locked fingers/knuckles). One-handed placement or redirection of the ball with the fingers (dink or open-handed tip) is a fault."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "skyball-for-the-win",
+   "title": "Optional tradition: Skyball for the Win",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "When your team serves for the win with a lead of at least two points (for example, 20–18), try serving as high as you can. It’s a league tradition and entirely optional."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "power-line",
+   "title": "Power Line",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "A ball hitting the power line above a playable area shall remain in play provided the ball contacts the power line on the side of the net that is occupied by the team that last played the ball."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "If your team hits the ball into the power line "
+      },
+      {
+       "text": "on your side",
+       "bold": true
+      },
+      {
+       "text": " of the court, "
+      },
+      {
+       "text": "keep playing",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "If your team hits the ball into the power line on the "
+      },
+      {
+       "text": "OTHER side",
+       "bold": true
+      },
+      {
+       "text": " of the court, the play is dead, and your team "
+      },
+      {
+       "text": "loses the point",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "lights-out",
+   "title": "Lights Out",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "The park's stadium lights are on a timer and shut off at a scheduled time each night. The court lights stay off as long as the park lights are bright enough, then automatically turn on once it gets dark. When the park lights cut out, there is a brief 2-second darkness before the court lights come on. If a point is actively in play when the lights go out, "
+      },
+      {
+       "text": "replay the point",
+       "bold": true
+      },
+      {
+       "text": ". It is not fair to lose a point to the darkness."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "female-rotation-requirement",
+   "title": "Female & Rotation Requirement",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "5s:",
+       "bold": true
+      },
+      {
+       "text": " 2 females on the court. Rotation required on serve."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "4s:",
+       "bold": true
+      },
+      {
+       "text": " 1 female on the court. No rotation requirement."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "3s:",
+       "bold": true
+      },
+      {
+       "text": " 1 female on the court. No rotation requirement."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "2s:",
+       "bold": true
+      },
+      {
+       "text": " No female or rotation requirement."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "substitutions",
+   "title": "Substitutions",
+   "lines": [
+    {
+     "heading": "Eligibility and skill level",
+     "id": "eligibility-and-skill-level"
+    },
+    {
+     "parts": [
+      {
+       "text": "Need a sub? Post in the league ",
+       "bold": true
+      },
+      {
+       "text": "GroupMe",
+       "bold": true,
+       "href": "https://groupme.com/join_group/115950918/jG3kZJ04"
+      },
+      {
+       "text": " chat.",
+       "bold": true
+      },
+      {
+       "text": " Any eligible player can volunteer to fill in."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Subs must be registered and paid for the current season in our league. Players from "
+      },
+      {
+       "text": "any league night",
+       "bold": true
+      },
+      {
+       "text": " may substitute, subject to the rules below."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Subs must be reasonably comparable in skill to the player they are replacing. "
+      },
+      {
+       "text": "Lower-skilled subs are always welcome.",
+       "bold": true
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Recreational subs must be on a recreational team roster",
+       "bold": true
+      },
+      {
+       "text": ", except for Shuffle league players as noted below. Players who are on both a recreational-division team and a competitive-division team are eligible to sub in the recreational division. Competitive-division players who are not on a recreational-division roster are not eligible to sub, even if they “play down.”"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Shuffle league players",
+       "bold": true
+      },
+      {
+       "text": " who are not on any other team roster may sub in the recreational division, unless the league directors have determined they are competitive-level players."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Recreational-division players may always sub for competitive teams.",
+       "bold": true
+      }
+     ]
+    },
+    {
+     "heading": "Regular season",
+     "id": "regular-season"
+    },
+    {
+     "parts": [
+      {
+       "text": "Eligible subs "
+      },
+      {
+       "text": "do not require approval",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "A recreational team that uses an ineligible sub "
+      },
+      {
+       "text": "forfeits the match",
+       "bold": true
+      },
+      {
+       "text": ", even if the match has already been played."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Report eligibility concerns to the league directors. "
+      },
+      {
+       "text": "The directors may enforce a forfeit and correct scores at any time, including after scores have been submitted.",
+       "bold": true
+      }
+     ]
+    },
+    {
+     "heading": "Playoff substitutions",
+     "id": "playoff-substitutions"
+    },
+    {
+     "parts": [
+      {
+       "text": "All eligibility and skill-level rules above apply during playoffs."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Each team may use "
+      },
+      {
+       "text": "only one sub during the playoffs",
+       "bold": true
+      },
+      {
+       "text": ", unless a player gets injured during the tournament."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Playoff subs require approval.",
+       "bold": true
+      },
+      {
+       "text": " Post the request in the captains’ GroupMe chat by "
+      },
+      {
+       "text": "2:00 PM on playoff day",
+       "bold": true
+      },
+      {
+       "text": ". Name the sub and the player they’re replacing. The night directors will create a poll for the other captains from that night to approve or deny the request."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Only the other captains from that league night vote.",
+       "bold": true
+      },
+      {
+       "text": " A majority of votes cast determines approval. The league directors may break a tie. If most captains do not vote, the league directors make the final decision."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "If a sub request is denied, the team may still play with its rostered players present. "
+      },
+      {
+       "text": "The minimum female requirement is waived for that match.",
+       "bold": true
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Using an ineligible or unapproved sub "
+      },
+      {
+       "text": "results in a forfeit",
+       "bold": true
+      },
+      {
+       "text": ", even if the match is played. Concerns must be raised with league organizers "
+      },
+      {
+       "text": "before the next round begins",
+       "bold": true
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "playoffs",
+   "title": "Playoffs",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "Playoff brackets are run in a tournament format, but each bracket's match structure and scoring format may vary based on bracket size and schedule. Depending on the bracket, matches may be a single game to 21 or best-of-three, and scoring may be straight up or win by 2."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "The higher seed gets to choose the serve or the side of the court."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "choosing-a-division",
+   "title": "Choosing a division",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "Both divisions play coed 4v4 and call their own games. Letter ratings like C, B, BB and A vary between leagues. Choose the rules your team wants to play by."
+      }
+     ]
+    },
+    {
+     "heading": "Recreational",
+     "id": "recreational"
+    },
+    {
+     "parts": [
+      {
+       "text": "Play by the "
+      },
+      {
+       "text": "standard league rules",
+       "href": "#the-game"
+      },
+      {
+       "text": ". This is a good fit if you’re learning to pass a serve or want to play without the extra restrictions on sets, tips and receiving."
+      }
+     ]
+    },
+    {
+     "heading": "Competitive",
+     "id": "competitive"
+    },
+    {
+     "parts": [
+      {
+       "text": "Choose this division if your team wants stricter calls. Hand sets must be clean, you can’t hand set over the net, and open-handed tips are faults. Read the "
+      },
+      {
+       "text": "competitive rules",
+       "href": "#extra-rules-for-competitive-divisions"
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "heading": "Playing solo",
+     "id": "playing-solo"
+    },
+    {
+     "parts": [
+      {
+       "text": "Sign up individually for either division and we’ll place you on a team. For different teammates each week, try Shuffle."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "rainouts",
+   "title": "Rainouts",
+   "lines": [
+    {
+     "parts": [
+      {
+       "text": "Check the "
+      },
+      {
+       "text": "league GroupMe",
+       "href": "https://groupme.com/join_group/115950918/jG3kZJ04"
+      },
+      {
+       "text": " by 5 PM on game day for cancellations. Captains, share the call with your team. We’ll post any later weather updates in the same chat."
+      }
+     ]
+    },
+    {
+     "heading": "Rescheduling",
+     "id": "rescheduling"
+    },
+    {
+     "parts": [
+      {
+       "text": "Makeup games can start at 9:30 PM on a league night or move to the end of the season. Your night director decides, usually after a vote by the captains. Check the schedule for your new game time."
+      }
+     ]
+    },
+    {
+     "heading": "Will likely play in",
+     "id": "will-likely-play-in"
+    },
+    {
+     "parts": [
+      {
+       "text": "Light drizzle or moderate rain"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Wet sand from previous rain, but no current rain"
+      }
+     ]
+    },
+    {
+     "heading": "Will not play in",
+     "id": "will-not-play-in"
+    },
+    {
+     "parts": [
+      {
+       "text": "Any lightning sightings"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Flooded courts"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "text": "Heavy rain"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

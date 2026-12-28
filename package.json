@@ -20,6 +20,7 @@
     "check:weather": "node scripts/check-weather.mjs",
     "champions": "node scripts/champion-wizard.mjs",
     "sync:champions": "node scripts/sync-champions-cache.mjs",
+    "sync:rules": "node scripts/sync-rules.mjs",
     "test:visual": "playwright test",
     "test:visual:baseline": "playwright test --update-snapshots=all"
   },

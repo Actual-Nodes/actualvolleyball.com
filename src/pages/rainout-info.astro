@@ -2,7 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import { Check, X, CircleCheck, CircleX } from '@lucide/astro';
-import { GROUPME_MAIN_URL } from '../lib/community';
+import RuleText from '../components/RuleText.astro';
+import { getRuleSection, RAINOUTS } from '../lib/rules';
+
+const { groups } = await getRuleSection(RAINOUTS);
 ---
 
 <Layout title="Rainout Info | Matt's Volleyball" description="Matt's Volleyball inclement weather and rainout policy. Learn when games are canceled and how they're rescheduled.">
@@ -12,72 +15,42 @@ import { GROUPME_MAIN_URL } from '../lib/community';
   <section class="py-12 md:py-20">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
 
-      <!-- Main Policy -->
-      <div class="bg-ocean-600/5 border-l-4 border-ocean-500 px-6 py-5 rounded-r-lg mb-12">
-        <p class="text-ocean-800 text-lg font-semibold leading-relaxed">
-          Check the <a class="underline" href={GROUPME_MAIN_URL}>league GroupMe</a> by 5 PM on game day for cancellations. Captains, share the call with your team. We’ll post any later weather updates in the same chat.
-        </p>
-      </div>
-
-      <div class="mb-12">
-        <h2 class="section-heading mb-4">Rescheduling</h2>
-        <p class="text-ocean-700 leading-relaxed">
-          Makeup games can start at 9:30 PM on a league night or move to the end of the season. Your night director decides, usually after a vote by the captains. Check the <a class="underline" href="/leagues/schedule/">schedule</a> for your new game time.
-        </p>
-      </div>
-
-      <!-- Conditions -->
-      <div class="grid sm:grid-cols-2 gap-8">
-        <!-- Will Play -->
-        <div class="card p-6 md:p-8">
-          <div class="flex items-center gap-3 mb-4">
-            <span class="w-10 h-10 bg-ocean-500 rounded-full flex items-center justify-center text-white">
-              <CircleCheck class="w-5 h-5" />
-            </span>
-            <h2 class="font-display font-bold text-xl text-ocean-600">Will Likely Play In</h2>
+      {groups.map((group) => {
+        const yes = group.id === 'will-likely-play-in';
+        const no = group.id === 'will-not-play-in';
+        if (!group.heading) {
+          return (
+            <div class="bg-ocean-600/5 border-l-4 border-ocean-500 px-6 py-5 rounded-r-lg mb-12">
+              {group.rules.map((parts) => <p class="text-ocean-800 text-lg font-semibold leading-relaxed"><RuleText parts={parts} /></p>)}
+            </div>
+          );
+        }
+        if (!yes && !no) {
+          return (
+            <div class="mb-12">
+              <h2 class="section-heading mb-4">{group.heading}</h2>
+              {group.rules.map((parts) => <p class="text-ocean-700 leading-relaxed mb-3"><RuleText parts={parts} /></p>)}
+            </div>
+          );
+        }
+        const Mark = yes ? Check : X;
+        const Badge = yes ? CircleCheck : CircleX;
+        return (
+          <div class="card p-6 md:p-8 mb-8">
+            <div class="flex items-center gap-3 mb-4">
+              <span class:list={['w-10 h-10 rounded-full flex items-center justify-center text-white', yes ? 'bg-ocean-500' : 'bg-ocean-700']}><Badge class="w-5 h-5" /></span>
+              <h2 class="font-display font-bold text-xl text-ocean-600">{group.heading}</h2>
+            </div>
+            <ul class="space-y-3">
+              {group.rules.map((parts) => (
+                <li class="flex items-start gap-3 text-ocean-700">
+                  <Mark class:list={['w-5 h-5 shrink-0 mt-0.5', yes ? 'text-ocean-500' : 'text-ocean-700']} /><span><RuleText parts={parts} /></span>
+                </li>
+              ))}
+            </ul>
           </div>
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-ocean-700">
-              <Check class="w-5 h-5 text-ocean-500 shrink-0 mt-0.5" />
-              Light drizzle or moderate rain
-            </li>
-            <li class="flex items-start gap-3 text-ocean-700">
-              <Check class="w-5 h-5 text-ocean-500 shrink-0 mt-0.5" />
-              Wet sand from previous rain, but no current rain
-            </li>
-          </ul>
-        </div>
-
-        <!-- Won't Play -->
-        <div class="card p-6 md:p-8">
-          <div class="flex items-center gap-3 mb-4">
-            <span class="w-10 h-10 bg-ocean-700 rounded-full flex items-center justify-center text-white">
-              <CircleX class="w-5 h-5" />
-            </span>
-            <h2 class="font-display font-bold text-xl text-ocean-600">Will NOT Play In</h2>
-          </div>
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-ocean-700">
-              <X class="w-5 h-5 text-ocean-700 shrink-0 mt-0.5" />
-              Any lightning sightings
-            </li>
-            <li class="flex items-start gap-3 text-ocean-700">
-              <X class="w-5 h-5 text-ocean-700 shrink-0 mt-0.5" />
-              Flooded courts
-            </li>
-            <li class="flex items-start gap-3 text-ocean-700">
-              <X class="w-5 h-5 text-ocean-700 shrink-0 mt-0.5" />
-              Heavy rain
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="mt-12 bg-sand-100 rounded-2xl p-6 border border-sand-200 text-center">
-        <p class="text-ocean-600/80 text-sm">
-          Watch the <a href={GROUPME_MAIN_URL} target="_blank" rel="noopener noreferrer" class="text-ocean-600 font-semibold underline hover:text-ocean-500">GroupMe</a> for real-time updates on game day.
-        </p>
-      </div>
+        );
+      })}
     </div>
   </section>
 </Layout>

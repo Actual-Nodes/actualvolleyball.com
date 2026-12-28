@@ -1,0 +1,11 @@
+---
+// One rule's words, with its bold parts and links.
+import type { RulePart } from '../lib/rules';
+interface Props { parts: RulePart[] }
+const { parts } = Astro.props;
+---
+{parts.map(({ text, bold, href }) => {
+  const away = href?.startsWith('https:') ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+  const words = bold ? <strong>{text}</strong> : text;
+  return href ? <a href={href} {...away} class="text-ocean-600 font-semibold underline hover:text-ocean-500">{words}</a> : words;
+})}
