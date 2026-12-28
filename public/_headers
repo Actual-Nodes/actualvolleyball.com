@@ -3,3 +3,8 @@
 /hero.json
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300
+
+# The newest champions, for the league app's front page. See src/pages/champions.json.ts.
+/champions.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
