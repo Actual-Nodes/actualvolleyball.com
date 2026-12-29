@@ -58,11 +58,16 @@ export const FINALISTS: Finalist[] = [
       'Come play some volleyball. Stay for some good company.',
       'Some experience required. This counts.',
       'Some assembly required. We’re waiting on two more.',
+      'Some volleyball was played.',
+      'Some restrictions apply. Mainly the net.',
+      'Some wins. Some losses. Some drinks.',
     ],
   },
   {
     name: 'Nobody’s Volleyball Co.',
     slogans: [
+      'Nobody’s Volleyball. Everybody’s welcome.',
+      'Nobody’s fault. We checked.',
       'Nobody’s got it.',
       'Nobody’s ball. Four people called it.',
       'Nobody’s in charge. I just have the keys.',
@@ -71,15 +76,19 @@ export const FINALISTS: Finalist[] = [
   {
     name: 'Unclaimed Volleyball Co.',
     slogans: [
-      'Unclaimed at 6:29. Playing doubles at 6:30.',
-      'One unclaimed point. Both teams insist it’s theirs now.',
+      'Great pass: claimed by three. Bad pass: unclaimed.',
+      'No team? No problem. You’re Unclaimed.',
+      'Show up unclaimed. Leave with a team.',
     ],
   },
   {
     name: 'Matt’s Volleyball',
     slogans: [
-      'Keep the name we have.',
       'Come for the volleyball, stay for the people.',
+      'It was only supposed to be temporary.',
+      'No, I’m not Matt.',
+      'Ask Matt. He’ll ask the night director.',
+      'Yes, there’s an actual Matt.',
     ],
   },
   {

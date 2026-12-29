@@ -86,14 +86,14 @@ const subtitle = {
                       class="group w-full flex items-start gap-4 text-left bg-white rounded-lg border-2 border-sand-300 p-4 sm:p-5 transition-colors enabled:hover:border-ocean-500 aria-pressed:border-ocean-700 enabled:aria-pressed:hover:border-ocean-700 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ocean-600"
                     >
                       <span aria-hidden="true" class="badge shrink-0 w-11 h-11 rounded-full border-2 border-sand-400 flex items-center justify-center font-display font-black text-xl text-white group-disabled:hidden group-aria-pressed:bg-coral-500 group-aria-pressed:border-coral-500"></span>
-                      <span class="min-w-0 flex-1 pt-1.5 group-disabled:pt-0">
+                      <span class="flow-root min-w-0 flex-1 pt-1.5 group-disabled:pt-0">
+                        <NameShirt name={finalist.name} index={index} class="float-right ml-3 mb-2 w-28 sm:w-36 h-auto" />
                         <span id={`${id}-place`} class="sr-only"></span>
                         <span id={`${id}-name`} class="block font-display font-extrabold text-xl sm:text-2xl leading-tight text-ocean-800 break-words">{finalist.name}</span>
                         <span id={`${id}-slogans`} class="block mt-1.5 space-y-1 text-ocean-600 leading-snug">
                           {finalist.slogans.map((slogan) => <span class="block break-words">{slogan}</span>)}
                         </span>
                       </span>
-                      <NameShirt name={finalist.name} index={index} class="shrink-0 w-28 sm:w-36 h-auto" />
                     </button>
                   </li>
                 );
