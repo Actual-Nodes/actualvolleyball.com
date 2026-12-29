@@ -50,6 +50,8 @@ export const FINALISTS: Finalist[] = [
       'Scheduled 6:30. Actual 6:40.',
       'Actual adults. Limited supervision.',
       'Planned drinks: 1. Actual: 4.',
+      'Actual sand. In your actual car.',
+      'Actual damages: two knees, one shoulder, one bar tab.',
     ],
   },
   {
