@@ -348,3 +348,55 @@ export function formatVoteReport(ballots: Ballot[], players: Set<string> | null,
     ...formatGroup('EVERYONE ELSE', group(false), finalists, final),
   ];
 }
+
+/** The storage the count reads, as Pages binds it. */
+export interface VoteKV {
+  get(key: string): Promise<string | null>;
+  list(opts: { prefix: string; cursor?: string }): Promise<{ keys: { name: string; metadata?: unknown }[]; list_complete: boolean; cursor?: string }>;
+}
+
+/** Every key under a prefix. */
+export async function listKeys(kv: Pick<VoteKV, 'list'>, prefix: string): Promise<{ name: string; metadata?: unknown }[]> {
+  const keys: { name: string; metadata?: unknown }[] = [];
+  let cursor: string | undefined;
+  do {
+    const page = await kv.list({ prefix, cursor });
+    keys.push(...page.keys);
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  return keys;
+}
+
+async function readVotes(kv: VoteKV): Promise<{ ballots: Ballot[]; players: Set<string> | null }> {
+  const ballots = (await listKeys(kv, NAME_VOTE_PREFIX)).map((k) => ({
+    voter: k.name.slice(NAME_VOTE_PREFIX.length),
+    picks: (k.metadata as { picks?: string[] })?.picks ?? [],
+  }));
+  const players = await kv.get(PLAYER_IDS_KEY);
+  return { ballots, players: players ? new Set(JSON.parse(players)) : null };
+}
+
+/** The full count, for the VOTES command. */
+export async function voteReport(kv: VoteKV): Promise<string[]> {
+  const { ballots, players } = await readVotes(kv);
+  return formatVoteReport(ballots, players);
+}
+
+/** The evening tally: one short message with each group's leader and top five first picks. */
+export async function voteSummary(kv: VoteKV, finalists: Finalist[] = FINALISTS): Promise<string> {
+  const { ballots, players } = await readVotes(kv);
+  if (ballots.length === 0) return '🗳️ Name vote: no votes yet.';
+  const names = new Map(finalists.map((f) => [finalistId(f), f.name]));
+  const group = (title: string, picks: string[][]) => {
+    if (picks.length === 0) return `${title}: 0`;
+    const { rounds, winners } = tally(picks, [...names.keys()]);
+    const top = rounds[0].counts.filter(([, n]) => n > 0).slice(0, 5).map(([id, n]) => `${names.get(id)} ${n}`);
+    return [`${title}: ${picks.length}`, `${winners.length > 1 ? 'Tied' : 'Leading'}: ${winners.map((id) => names.get(id)).join(' and ') || 'nobody'}`,
+      `First picks: ${top.join(', ') || 'none'}`].join('\n');
+  };
+  const inGroup = (isPlayer: boolean) => ballots.filter((b) => players!.has(b.voter) === isPlayer).map((b) => b.picks);
+  const groups = players
+    ? [group('2026 players', inGroup(true)), group('Everyone else', inGroup(false))]
+    : [group("Everyone (the 2026 player list isn't loaded)", ballots.map((b) => b.picks))];
+  return [`🗳️ Name vote: ${ballots.length} vote${ballots.length === 1 ? '' : 's'} so far`, ...groups, 'Type VOTES for the full count.'].join('\n\n');
+}

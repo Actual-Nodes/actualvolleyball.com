@@ -26,7 +26,7 @@
 import { parseCommand, replyFor, statusWording, etToday } from '../../../src/lib/bot/commands';
 import { postAsBot, packMessages, MAIN_GROUP_ID, CONTROL_GROUP_ID } from '../../../src/lib/bot/groupme';
 import { NAME_IDEA_PREFIX, formatIdeasReport, type NameIdea } from '../../../src/lib/nameContest';
-import { NAME_VOTE_PREFIX, PLAYER_IDS_KEY, formatVoteReport } from '../../../src/lib/nameVote';
+import { listKeys, voteReport } from '../../../src/lib/nameVote';
 import { STATUS_KEY, secondsUntilEtFourAm, type SiteStatus } from '../../../src/lib/bot/siteStatus';
 
 interface KV {
@@ -57,18 +57,6 @@ function sameSecret(a: string, b: string): boolean {
   let diff = 0;
   for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
   return diff === 0;
-}
-
-/** Every key under a prefix, across as many pages as it takes. */
-async function listKeys(kv: KV, prefix: string): Promise<{ name: string; metadata?: unknown }[]> {
-  const keys: { name: string; metadata?: unknown }[] = [];
-  let cursor: string | undefined;
-  do {
-    const page = await kv.list({ prefix, cursor });
-    keys.push(...page.keys);
-    cursor = page.list_complete ? undefined : page.cursor;
-  } while (cursor);
-  return keys;
 }
 
 /** Every stored league name idea, oldest first (the keys sort by arrival time). */
@@ -132,12 +120,7 @@ async function handle(msg: GroupMeMessage, env: Env): Promise<void> {
         await reply('⚠️ Storage (MV_STATE) isn\'t set up, so there is nothing to count.');
         return;
       }
-      const ballots = (await listKeys(env.MV_STATE, NAME_VOTE_PREFIX)).map((k) => ({
-        voter: k.name.slice(NAME_VOTE_PREFIX.length),
-        picks: (k.metadata as { picks?: string[] })?.picks ?? [],
-      }));
-      const players = await env.MV_STATE.get(PLAYER_IDS_KEY);
-      for (const text of packMessages(formatVoteReport(ballots, players ? new Set(JSON.parse(players)) : null))) await reply(text);
+      for (const text of packMessages(await voteReport(env.MV_STATE))) await reply(text);
       return;
     }
 
