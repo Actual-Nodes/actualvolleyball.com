@@ -67,19 +67,19 @@ const promo = (kind: HomePromo['kind'], copy: PromoCopy, path: string, image: Ho
 
 /**
  * The promo that has the hero right now, or null when the hero belongs to
- * the season. Between seasons only: registration always outranks it. The vote
- * takes over on the deploy that fills in the ballot (FINALISTS); until then
- * the contest has the hero while ideas are still being taken.
+ * the season. Between seasons only: registration always outranks it. The
+ * contest has the hero while ideas are still being taken, even once voting is
+ * open. The vote takes over on the first build after that.
  */
 export function homePromo(now: Date = BUILD_NOW): HomePromo | null {
   if (!IS_OFFSEASON) return null;
-  if (voteState(now) === 'open') {
-    return promo('name-vote', NAME_VOTE_COPY, VOTE_PAGE_PATH,
-      { path: '/images/vote-shirts.png', width: 1120, height: 840, alt: 'Three league shirts numbered 1, 2 and 3' }, NAME_VOTE.closesAt);
-  }
   if (isContestOpen(now)) {
     return promo('name-contest', NAME_CONTEST_COPY, CONTEST_PAGE_PATH,
       { path: '/images/contest-shirt.png', width: 560, height: 488, alt: 'A blank league shirt that says Name goes here, with a ticket for a free season' }, NAME_CONTEST.closesAt);
+  }
+  if (voteState(now) === 'open') {
+    return promo('name-vote', NAME_VOTE_COPY, VOTE_PAGE_PATH,
+      { path: '/images/vote-shirts.png', width: 1120, height: 840, alt: 'Three league shirts numbered 1, 2 and 3' }, NAME_VOTE.closesAt);
   }
   return null;
 }

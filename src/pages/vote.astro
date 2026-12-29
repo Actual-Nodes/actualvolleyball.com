@@ -157,6 +157,14 @@ const subtitle = {
       const buttons = [...list.querySelectorAll<HTMLButtonElement>('button[data-id]')];
       let picks: string[] = [];
 
+      // Names near the top of a list pick up extra votes, so shuffle them on
+      // every visit.
+      for (let i = buttons.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [buttons[i], buttons[j]] = [buttons[j], buttons[i]];
+      }
+      list.append(...buttons.map((b) => b.closest('li')!));
+
       // Take the token out of the address bar, so copying the page's address
       // doesn't hand someone else this player's vote. A refresh still works.
       const url = new URL(location.href);
@@ -266,12 +274,6 @@ const subtitle = {
 
       async function start() {
         linkForm.hidden = true;
-        // Names near the top of a list pick up extra votes, so every player
-        // gets their own order. It comes from the link, so it stays put.
-        const score = (id: string) => [...`${token}${id}`].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
-        const order = new Map(buttons.map((b) => [b, score(b.dataset.id!)]));
-        buttons.sort((a, b) => order.get(a)! - order.get(b)!);
-        list.append(...buttons.map((b) => b.closest('li')!));
         note.textContent = 'Checking your voting link…';
         try {
           const saved = await call('GET');

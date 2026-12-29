@@ -15,11 +15,12 @@ import { NAME_VOTE, VOTE_CLOSES_LABEL, VOTE_PAGE_PATH, voteState } from '../lib/
 // aside for a "voting next" note; the API refuses late entries as well.
 const open = isContestOpen(BUILD_NOW);
 // Once the ballot is up, this page points at it.
-const voting = !open && voteState(BUILD_NOW) === 'open';
+const voteOpen = voteState(BUILD_NOW) === 'open';
+const voting = !open && voteOpen;
 
 const steps = [
   { icon: Lightbulb, title: 'Send a name', text: `Add as many slogans as you like. Send your ideas by ${CONTEST_CLOSES_LABEL}.` },
-  { icon: Vote, title: 'Players vote', text: `Every name that isn’t taken goes on the ballot. Voting starts ${NAME_VOTE.opensLabel}. Everyone who sends in a name gets a vote.` },
+  { icon: Vote, title: 'Players vote', text: `Every name that isn’t taken goes on the ballot. ${voteOpen ? `Voting is open through ${VOTE_CLOSES_LABEL}` : `Voting starts ${NAME_VOTE.opensLabel}`}. Everyone who sends in a name gets a vote.` },
   { icon: Trophy, title: 'Win a season and swag', text: 'We pick the name Sunday, January 3. If it’s yours, you get a free season and some of the first swag with it on.' },
 ];
 
@@ -78,7 +79,7 @@ const inputClass = 'w-full px-4 py-3 rounded-xl border border-sand-300 bg-white 
 
             <div id="idea-success" hidden class="bg-ocean-50 border border-ocean-200 rounded-xl p-5 mb-6" role="status">
               <h3 class="font-display font-bold text-ocean-700 text-lg mb-1">Got it!</h3>
-              <p class="text-ocean-600/80 text-sm mb-3">Your idea is in. We’ll email you a link to vote on the finalists when voting starts {NAME_VOTE.opensLabel}.</p>
+              <p class="text-ocean-600/80 text-sm mb-3">Your idea is in. {voteOpen ? 'We’ll email you a link to vote.' : `We’ll email you a link to vote on the finalists when voting starts ${NAME_VOTE.opensLabel}.`}</p>
               <button type="button" id="idea-another" class="text-ocean-600 font-semibold underline hover:text-ocean-500">Send another name</button>
             </div>
 

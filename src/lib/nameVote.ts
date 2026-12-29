@@ -42,7 +42,91 @@ export const NAME_VOTE = {
  * repo is public, so leave it empty until the domains are reserved. Never add
  * who sent a name in.
  */
-export const FINALISTS: Finalist[] = [];
+export const FINALISTS: Finalist[] = [
+  {
+    name: 'Actual Volleyball Co.',
+    slogans: [
+      'Not pickleball. Actual volleyball.',
+      'Scheduled 6:30. Actual 6:40.',
+      'Actual adults. Limited supervision.',
+      'Planned drinks: 1. Actual: 4.',
+    ],
+  },
+  {
+    name: 'Some Volleyball Co.',
+    slogans: [
+      'Come play some volleyball. Stay for some good company.',
+      'Some experience required. This counts.',
+      'Some assembly required. We’re waiting on two more.',
+    ],
+  },
+  {
+    name: 'Nobody’s Volleyball Co.',
+    slogans: [
+      'Nobody’s got it.',
+      'Nobody’s ball. Four people called it.',
+      'Nobody’s in charge. I just have the keys.',
+    ],
+  },
+  {
+    name: 'Unclaimed Volleyball Co.',
+    slogans: [
+      'Unclaimed at 6:29. Playing doubles at 6:30.',
+      'One unclaimed point. Both teams insist it’s theirs now.',
+    ],
+  },
+  {
+    name: 'Matt’s Volleyball',
+    slogans: [
+      'Keep the name we have.',
+      'Come for the volleyball, stay for the people.',
+    ],
+  },
+  {
+    name: 'Friends and Fun League',
+    slogans: [
+      'A league where everyone supports one another.',
+    ],
+  },
+  {
+    name: 'Outta Pocket Volleyball Co.',
+    slogans: [
+      'Uncontainable fun',
+    ],
+  },
+  {
+    name: 'Volley McBallface',
+    slogans: [
+      'Right in the face',
+    ],
+  },
+  {
+    name: 'Moxxi’s Volleyball Misfits',
+    slogans: [
+      'Show your teeth!',
+      'Now with fewer fleas!',
+      'Fetch up some fun',
+    ],
+  },
+  {
+    name: 'Unleashed Volleyball Co.',
+    slogans: [
+      'Off the leash. Onto the court.',
+      'Sit. Stay. Spike.',
+      'Built for the pack. Open to all.',
+      'Serious swings. Unserious post-game.',
+    ],
+  },
+  {
+    name: 'The Social NETwork',
+    slogans: [
+      'Play hard. Mingle harder.',
+      'Good rallies. Great company.',
+      'We call it “team building.”',
+      'Less scrolling. More serving.',
+    ],
+  },
+];
 
 export interface OtherIdea {
   name: string;
@@ -55,7 +139,28 @@ export interface OtherIdea {
  * Fill this in on the same deploy as FINALISTS, never before, and never add
  * who sent a name in.
  */
-export const OTHER_IDEAS: OtherIdea[] = [];
+export const OTHER_IDEAS: OtherIdea[] = [
+  { name: 'Side Out Social', reason: 'Another club or league already uses it.' },
+  { name: 'Valhalla Volleyball', reason: 'Another club or league already uses it.' },
+  { name: 'MVB (More Volleyball)', reason: 'Another club or league already uses it.' },
+  { name: 'Rally Point', reason: 'Another club or league already uses it.' },
+  { name: 'All In Volleyball', reason: 'Another club or league already uses it.' },
+  { name: 'Happy Hour Volleyball Club', reason: 'Other leagues already use it.' },
+  { name: 'Cornelius Volleyball Club (CVC)', reason: 'Another local club already goes by CVC.' },
+  { name: 'Lakeside Volley Club', reason: 'Several clubs already use it.' },
+  { name: 'The Sandlot', reason: 'Other leagues already use it.' },
+  { name: 'The Sandlot Social', reason: 'Other leagues already use Sandlot, and the website’s taken.' },
+  { name: 'Planet Volleywood', reason: 'Another club or league already uses it.' },
+  { name: 'Sandbar Social', reason: 'The website’s already taken.' },
+  { name: 'The Sand Society', reason: 'The website’s already taken.' },
+  { name: 'The Collective', reason: 'The website’s already taken.' },
+  { name: 'Block Party', reason: 'The website’s already taken.' },
+  { name: 'Rally Together', reason: 'The website’s already taken.' },
+  { name: 'Beach Bums Volleyball', reason: 'Another league already uses the name and the website.' },
+  { name: 'Court Culture', reason: 'Several brands already use it.' },
+  { name: 'Set for Life', reason: 'Several brands already use it.' },
+  { name: 'Life is a Beach League', reason: 'Another club or league already uses it.' },
+];
 
 export const VOTE_CLOSES_LABEL = new Date(`${NAME_VOTE.closesAt.slice(0, 10)}T12:00:00Z`)
   .toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
