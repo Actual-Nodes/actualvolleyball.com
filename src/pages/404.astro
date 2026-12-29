@@ -39,13 +39,26 @@ const links = [
 
 <Layout noindex title="Page Not Found | Matt's Volleyball" description="The page you're looking for doesn't exist.">
   <PageHero>
-    <h1 class="font-display font-black text-7xl sm:text-8xl md:text-9xl mb-4">404</h1>
-    <p class="text-white/80 text-lg md:text-xl max-w-2xl mx-auto">
-      Page not found
+    <h1 class="font-display font-black text-5xl sm:text-7xl md:text-8xl">That one’s out.</h1>
+    <p id="call" aria-live="polite" class="mt-4 min-h-14 text-white/80 text-lg md:text-xl max-w-2xl mx-auto">
+      404. This page landed outside the lines.
     </p>
+    <button id="challenge" type="button" class="btn-primary mt-2">Challenge the call</button>
+    <svg id="court" viewBox="0 0 800 250" class="mx-auto mt-2 block w-full max-w-4xl" aria-hidden="true">
+      <path d="M0 214H800V250H0Z" class="fill-sand-400" />
+      <path d="M440 208h16v14h-16z" class="fill-coral-500" />
+      <g id="gap" class="stroke-white" fill="none" stroke-width="3" stroke-linecap="round"><path /></g>
+      <g id="ball">
+        <circle r="25" class="fill-sand-50" />
+        <g fill="none" class="stroke-coral-500" stroke-width="3">
+          <path d="M0 0C-2-10 4-19 14-21M0 0C10 3 18 10 19 17M0 0C-8 7-20 8-25 2" />
+          <path d="M-9-23C-13-12-12-3-8 5M24-6C15-9 6-8-1-3M-13 21C-4 17 3 9 5 1" />
+        </g>
+      </g>
+    </svg>
   </PageHero>
 
-  <section class="py-16 md:py-24">
+  <section class="py-12 md:py-16">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <p class="text-center text-ocean-700/80 text-lg mb-10">
         Try one of these pages.
@@ -74,3 +87,46 @@ const links = [
     </div>
   </section>
 </Layout>
+
+<script>
+  const ball = document.querySelector<SVGGElement>('#ball')!;
+  const gap = document.querySelector<SVGPathElement>('#gap path')!;
+  const call = document.querySelector<HTMLElement>('#call')!;
+  const challenge = document.querySelector<HTMLButtonElement>('#challenge')!;
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const LINE = 456;
+  const GROUND = 189;
+  // Where each serve lands. All of them are out.
+  const serves = [560, 520, 640, 700];
+  const calls = ['Reviewed. Still out, just by less.', 'Somehow that one was worse.', 'Everyone saw it. It’s out.'];
+  let turn = 0;
+  let frame = 0;
+
+  const place = (x: number, y: number, spin: number) =>
+    ball.setAttribute('transform', `translate(${x} ${y}) rotate(${spin})`);
+  const measure = (x: number) =>
+    gap.setAttribute('d', `M${LINE + 4} 234H${x}M${LINE + 4} 227v14M${x} 227v14`);
+
+  function serve(to: number, done?: () => void) {
+    cancelAnimationFrame(frame);
+    gap.removeAttribute('d');
+    const land = () => { place(to, GROUND, to); measure(to); done?.(); };
+    if (still.matches) return land();
+    const start = performance.now();
+    const step = (now: number) => {
+      const t = Math.min(1, (now - start) / 1150);
+      place(-40 + (to + 40) * t, 110 + (GROUND - 110) * t - 330 * t * (1 - t), to * t);
+      if (t < 1) frame = requestAnimationFrame(step);
+      else land();
+    };
+    frame = requestAnimationFrame(step);
+  }
+
+  challenge.addEventListener('click', () => {
+    turn += 1;
+    const n = turn;
+    call.textContent = 'Taking another look.';
+    serve(serves[1 + ((n - 1) % 3)], () => { call.textContent = calls[Math.min(n - 1, calls.length - 1)]; });
+  });
+  serve(serves[0]);
+</script>
