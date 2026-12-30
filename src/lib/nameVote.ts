@@ -376,6 +376,33 @@ async function readVotes(kv: VoteKV): Promise<{ ballots: Ballot[]; players: Set<
   return { ballots, players: players ? new Set(JSON.parse(players)) : null };
 }
 
+/** First and second place with every ballot counted together, from the last round. */
+function topTwo(ballots: string[][], finalists: Finalist[]): string[] {
+  const names = new Map(finalists.map((f) => [finalistId(f), f.name]));
+  const { rounds, winners } = tally(ballots, [...names.keys()]);
+  if (winners.length === 0) return [];
+  const last = rounds.at(-1)!.counts;
+  const line = (place: string, ids: string[]) =>
+    `${ids.length > 1 ? `Tied for ${place}` : place}: ${ids.map((id) => names.get(id)).join(' and ')} (${last.find(([id]) => id === ids[0])![1]}${ids.length > 1 ? ' each' : ''})`;
+  if (winners.length > 1) return [line('1st', winners)];
+  const rest = last.filter(([id, n]) => id !== winners[0] && n > 0);
+  const second = rest.filter(([, n]) => n === rest[0][1]).map(([id]) => id);
+  return [line('1st', winners), ...(second.length ? [line('2nd', second)] : [])];
+}
+
+/**
+ * The notice for a new vote: totals, then the top two overall by ranked choice.
+ * Never the new ballot itself. `vote` is counted even if the listing is behind.
+ */
+export async function newVoteMessage(kv: VoteKV, vote: Ballot, finalists: Finalist[] = FINALISTS): Promise<string> {
+  const { ballots, players } = await readVotes(kv);
+  const all = [...ballots.filter((b) => b.voter !== vote.voter), vote];
+  const fromPlayers = players && all.filter((b) => players.has(b.voter)).length;
+  const total = `🗳️ New name vote. ${all.length} so far${fromPlayers === null ? '' : `: ${fromPlayers} from 2026 players, ${all.length - fromPlayers} from everyone else`}.`;
+  const top = topTwo(all.map((b) => b.picks), finalists);
+  return [total, ...(top.length ? ['Last round of ranked choice, everyone together:', ...top] : [])].join('\n');
+}
+
 /** The full count, for the VOTES command. */
 export async function voteReport(kv: VoteKV): Promise<string[]> {
   const { ballots, players } = await readVotes(kv);
