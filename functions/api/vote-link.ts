@@ -8,7 +8,7 @@
  * VOTE_EMAIL_DRY_RUN ('1' logs the link instead of emailing it, local only).
  */
 
-import { NAME_VOTE, VOTE_CLOSES_LABEL, voteState, voteToken, voterId } from '../../src/lib/nameVote';
+import { NAME_VOTE, voteState, voteToken, voterId } from '../../src/lib/nameVote';
 import { overLimit } from '../../src/lib/rateLimit';
 
 interface KV {
@@ -28,7 +28,7 @@ const fail = (status: number, error: string) => Response.json({ ok: false, error
 const TRY_AGAIN = "We couldn't send your link right now. Please try again later.";
 
 function linkEmail(link: string): { subject: string; htmlContent: string; textContent: string } {
-  const intro = `Rank your top three names for the league by ${VOTE_CLOSES_LABEL}.`;
+  const intro = "Rank your top three names for the league. Voting won't be open long.";
   const note = "This link is just for you, so please don't forward it. You can use it again to change your vote. If you didn't ask for it, you can ignore this email.";
   return {
     subject: 'Your voting link',
@@ -51,7 +51,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   }
 
   const state = voteState();
-  if (state === 'closed') return fail(410, `Voting closed ${VOTE_CLOSES_LABEL}. Thanks for playing along!`);
+  if (state === 'closed') return fail(410, 'Voting is closed. Thanks for playing along!');
   if (state === 'soon') return fail(409, `Voting starts ${NAME_VOTE.opensLabel}.`);
 
   const body = (await request.json().catch(() => null)) as { email?: unknown; website?: unknown } | null;

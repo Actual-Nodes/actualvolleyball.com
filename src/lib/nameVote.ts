@@ -28,7 +28,10 @@ export interface Finalist {
 export const NAME_VOTE = {
   /** How players read the first day of voting. */
   opensLabel: 'Thursday, December 31',
-  /** Last moment to vote, Eastern 'YYYY-MM-DD HH:MM:SS'. */
+  /**
+   * Last moment to vote, Eastern 'YYYY-MM-DD HH:MM:SS'. Never shown to players,
+   * since voting may close sooner. To close it now, set this to a past time.
+   */
   closesAt: '2027-01-02 23:59:59',
   maxPicks: 3,
   /** Limits on links asked for from the page. Phones on one carrier can share an IP address. */
@@ -172,9 +175,6 @@ export const OTHER_IDEAS: OtherIdea[] = [
   { name: 'Set for Life', reason: 'Several brands already use it.' },
   { name: 'Life is a Beach League', reason: 'Another club or league already uses it.' },
 ];
-
-export const VOTE_CLOSES_LABEL = new Date(`${NAME_VOTE.closesAt.slice(0, 10)}T12:00:00Z`)
-  .toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 export const VOTE_PAGE_PATH = '/vote/';
 export const NAME_VOTE_PREFIX = 'name-vote:';
@@ -334,7 +334,7 @@ function formatGroup(title: string, ballots: string[][], finalists: Finalist[], 
 export function formatVoteReport(ballots: Ballot[], players: Set<string> | null, finalists: Finalist[] = FINALISTS, now: Date = new Date()): string[] {
   if (ballots.length === 0) return ['🗳️ No votes yet.'];
   const final = voteState(now) === 'closed';
-  const header = `🗳️ League name vote (${final ? 'final' : `open until ${VOTE_CLOSES_LABEL}`})`;
+  const header = `🗳️ League name vote (${final ? 'final' : 'open'})`;
   if (!players) {
     return [
       `${header}\n⚠️ The list of 2026 players isn't loaded, so everyone is counted together.`,

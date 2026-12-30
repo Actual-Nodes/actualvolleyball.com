@@ -1,7 +1,7 @@
 name: Name vote tally
 
 # Posts the league name vote tally to the private Bot Test Group at 8 PM
-# Eastern each evening until voting closes on January 2, 2027. The site does
+# Eastern each evening while voting is open. The site does
 # the counting and posting (functions/api/vote-report.ts), at most once a day.
 # GitHub starts scheduled jobs late, so this starts early and waits for 8 PM.
 # Delete this file once the vote is over.

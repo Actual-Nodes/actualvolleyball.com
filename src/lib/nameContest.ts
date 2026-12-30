@@ -10,7 +10,7 @@ import { hasEtDatetimePassed } from './seasonConfig';
 
 export const NAME_CONTEST = {
   /** Last moment to send an idea, Eastern 'YYYY-MM-DD HH:MM:SS'. */
-  closesAt: '2026-12-29 23:59:59',
+  closesAt: '2026-12-29 21:00:00',
   /**
    * Ideas one IP address can send in an hour. Set well above what one person
    * needs: phones on the same carrier or Wi-Fi can share an address.

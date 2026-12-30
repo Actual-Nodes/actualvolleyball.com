@@ -4,7 +4,7 @@ import WaveDivider from '../components/WaveDivider.astro';
 import { Check } from '@lucide/astro';
 import { BUILD_NOW } from '../lib/seasonConfig';
 import NameShirt from '../components/NameShirt.astro';
-import { FINALISTS, NAME_VOTE, OTHER_IDEAS, VOTE_CLOSES_LABEL, finalistId, voteState } from '../lib/nameVote';
+import { FINALISTS, NAME_VOTE, OTHER_IDEAS, finalistId, voteState } from '../lib/nameVote';
 
 // Rank up to three finalists for the league's new name. Voting needs a personal
 // link (/vote/?t=...), which is what keeps it to one vote each. Without one,
@@ -14,7 +14,7 @@ const state = voteState(BUILD_NOW);
 
 const subtitle = {
   soon: `Voting starts ${NAME_VOTE.opensLabel}.`,
-  open: `Rank your top three by ${VOTE_CLOSES_LABEL}.`,
+  open: 'Rank your top three. Voting won’t be open long.',
   closed: 'Voting is closed. Thanks to everyone who voted.',
 }[state];
 ---
@@ -112,7 +112,7 @@ const subtitle = {
               Your vote is in
             </h2>
             <ol id="vote-summary" class="list-decimal pl-6 space-y-1 text-lg font-semibold text-ocean-800 marker:text-coral-600"></ol>
-            <p class="mt-4 text-ocean-600 leading-relaxed">You can change it until the end of {VOTE_CLOSES_LABEL}.</p>
+            <p class="mt-4 text-ocean-600 leading-relaxed">You can change it while voting is open.</p>
             <button type="button" id="vote-change" class="mt-2 py-2 font-semibold text-ocean-700 underline hover:text-ocean-500">Change my vote</button>
           </div>
 

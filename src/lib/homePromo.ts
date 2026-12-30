@@ -8,16 +8,15 @@
 
 import { BUILD_NOW, IS_OFFSEASON } from './seasonConfig';
 import { CONTEST_CLOSES_LABEL, CONTEST_PAGE_PATH, NAME_CONTEST, isContestOpen } from './nameContest';
-import { NAME_VOTE, VOTE_CLOSES_LABEL, VOTE_PAGE_PATH, voteState } from './nameVote';
+import { NAME_VOTE, VOTE_PAGE_PATH, voteState } from './nameVote';
 
 /** What a promo hero says. PromoHero.astro and /hero.json both read these. */
 export interface PromoCopy {
   /** The short line above the headline. */
   lead: string;
   headline: string;
-  /** Followed by the deadline: "Send your ideas by Tuesday, December 29." */
-  linePrefix: string;
-  deadline: string;
+  /** One or two short sentences under it. */
+  line: string;
   action: string;
   /** Names the button in analytics. */
   cta: string;
@@ -26,8 +25,7 @@ export interface PromoCopy {
 export const NAME_CONTEST_COPY: PromoCopy = {
   lead: 'Help us name the league',
   headline: 'Win a free season plus swag',
-  linePrefix: 'Send your ideas by',
-  deadline: CONTEST_CLOSES_LABEL,
+  line: `Send your ideas by ${CONTEST_CLOSES_LABEL}.`,
   action: 'Send your idea',
   cta: 'name-the-league',
 };
@@ -35,8 +33,8 @@ export const NAME_CONTEST_COPY: PromoCopy = {
 export const NAME_VOTE_COPY: PromoCopy = {
   lead: 'The names are in',
   headline: 'Vote for our new name',
-  linePrefix: 'Rank your top three by',
-  deadline: VOTE_CLOSES_LABEL,
+  // No date on purpose: voting may close early.
+  line: 'Rank your top three. Voting won’t be open long.',
   action: 'Vote now',
   cta: 'name-vote',
 };
@@ -59,7 +57,7 @@ const promo = (kind: HomePromo['kind'], copy: PromoCopy, path: string, image: Ho
   kind,
   lead: copy.lead,
   headline: copy.headline,
-  line: `${copy.linePrefix} ${copy.deadline}.`,
+  line: copy.line,
   action: { label: copy.action, path },
   image,
   closes,

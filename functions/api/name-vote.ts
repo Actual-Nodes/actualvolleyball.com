@@ -11,7 +11,7 @@
  * in the localvolleyballco-ops .env).
  */
 
-import { NAME_VOTE_PREFIX, VOTE_CLOSES_LABEL, parsePicks, voteState, voterFromToken } from '../../src/lib/nameVote';
+import { NAME_VOTE_PREFIX, parsePicks, voteState, voterFromToken } from '../../src/lib/nameVote';
 
 interface KV {
   get(key: string): Promise<string | null>;
@@ -36,7 +36,7 @@ async function check(request: Request, env: Env): Promise<{ key: string; kv: KV 
   const voter = await voterFromToken(token, env.VOTE_SECRET);
   if (!voter) return fail(401, "That voting link isn't complete. Open it again from your email, or enter your email for a new one.");
   const state = voteState();
-  if (state === 'closed') return fail(410, `Voting closed ${VOTE_CLOSES_LABEL}. Thanks for playing along!`);
+  if (state === 'closed') return fail(410, 'Voting is closed. Thanks for playing along!');
   if (state === 'soon') return fail(409, "Voting hasn't started yet.");
   return { key: `${NAME_VOTE_PREFIX}${voter}`, kv: env.MV_STATE };
 }
