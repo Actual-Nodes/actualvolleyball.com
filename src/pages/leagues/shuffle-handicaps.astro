@@ -19,7 +19,7 @@ const tagStyles: Record<HandicapTag, { chip: string; dot: string; active: string
   mindful: { chip: 'bg-teal-100 text-teal-800', dot: 'bg-teal-500', active: 'aria-pressed:bg-teal-600 aria-pressed:border-teal-600' },
   booster: { chip: 'bg-green-100 text-green-800', dot: 'bg-green-500', active: 'aria-pressed:bg-green-600 aria-pressed:border-green-600' },
   fundamentals: { chip: 'bg-indigo-100 text-indigo-800', dot: 'bg-indigo-500', active: 'aria-pressed:bg-indigo-600 aria-pressed:border-indigo-600' },
-  gameplay: { chip: 'bg-slate-100 text-slate-700', dot: 'bg-ocean-500', active: 'aria-pressed:bg-ocean-600 aria-pressed:border-ocean-600' },
+  gameplay: { chip: 'bg-slate-100 text-slate-700', dot: 'bg-deep-500', active: 'aria-pressed:bg-deep-600 aria-pressed:border-ocean-600' },
 };
 
 // Gameplay is most of Levels 2-4, so items don't repeat the chip.
@@ -34,7 +34,7 @@ const levelStyles: Record<number, { border: string; bg: string; text: string }> 
   1: { border: 'border-sand-300', bg: 'bg-sand-300', text: 'text-ocean-700' },
   2: { border: 'border-sand-400', bg: 'bg-sand-400', text: 'text-white' },
   3: { border: 'border-coral-400', bg: 'bg-coral-400', text: 'text-white' },
-  4: { border: 'border-ocean-600', bg: 'bg-ocean-600', text: 'text-white' },
+  4: { border: 'border-ocean-600', bg: 'bg-deep-600', text: 'text-white' },
 };
 ---
 
@@ -89,7 +89,7 @@ const levelStyles: Record<number, { border: string; bg: string; text: string }> 
           type="button"
           data-filter="all"
           aria-pressed="true"
-          class="text-sm font-semibold px-3 py-1.5 rounded-full border border-sand-300 bg-white text-ocean-700 hover:border-ocean-500 transition-colors aria-pressed:bg-ocean-700 aria-pressed:border-ocean-700 aria-pressed:text-white"
+          class="text-sm font-semibold px-3 py-1.5 rounded-full border border-sand-300 bg-surface text-ocean-700 hover:border-ocean-500 transition-colors aria-pressed:bg-deep-700 aria-pressed:border-ocean-700 aria-pressed:text-white"
         >
           All <span class="opacity-70 font-normal">{total}</span>
         </button>
@@ -98,9 +98,9 @@ const levelStyles: Record<number, { border: string; bg: string; text: string }> 
             type="button"
             data-filter={tag}
             aria-pressed="false"
-            class={`group inline-flex items-center gap-2 text-sm font-semibold px-3 py-1.5 rounded-full border border-sand-300 bg-white text-ocean-700 hover:border-ocean-500 transition-colors aria-pressed:text-white ${tagStyles[tag].active}`}
+            class={`group inline-flex items-center gap-2 text-sm font-semibold px-3 py-1.5 rounded-full border border-sand-300 bg-surface text-ocean-700 hover:border-ocean-500 transition-colors aria-pressed:text-white ${tagStyles[tag].active}`}
           >
-            <span class={`w-2.5 h-2.5 rounded-full ${tagStyles[tag].dot} group-aria-pressed:bg-white`}></span>
+            <span class={`w-2.5 h-2.5 rounded-full ${tagStyles[tag].dot} group-aria-pressed:bg-surface`}></span>
             {TAG_LABELS[tag]} <span class="opacity-70 font-normal">{count}</span>
           </button>
         ))}
@@ -135,7 +135,7 @@ const levelStyles: Record<number, { border: string; bg: string; text: string }> 
                           <span class={`text-xs font-semibold uppercase tracking-wide rounded px-2 py-0.5 ${tagStyles[h.tag].chip}`}>{TAG_LABELS[h.tag]}</span>
                         )}
                         {h.formats && (
-                          <span class="text-xs font-semibold uppercase tracking-wide text-coral-600 bg-sand-100 rounded px-2 py-0.5">{h.formats} only</span>
+                          <span class="text-xs font-semibold uppercase tracking-wide text-flame-600 bg-sand-100 rounded px-2 py-0.5">{h.formats} only</span>
                         )}
                       </div>
                     )}

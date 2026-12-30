@@ -28,7 +28,7 @@ const playoffDays = [...new Set(ALL_DIVISIONS.filter(d => d.hasPlayoffs).map(d =
 
       <!-- Print Button -->
       <div class="flex justify-end mb-4 print:hidden">
-        <button id="print-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium text-ocean-600 bg-white border border-sand-300 rounded-full hover:bg-sand-50 transition-colors">
+        <button id="print-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium text-ocean-600 bg-surface border border-sand-300 rounded-full hover:bg-sand-50 transition-colors">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
           </svg>
@@ -42,7 +42,7 @@ const playoffDays = [...new Set(ALL_DIVISIONS.filter(d => d.hasPlayoffs).map(d =
 
       <!-- Not Ready State -->
       <div id="playoffs-not-ready" class="text-center py-12 hidden">
-        <Trophy class="w-12 h-12 text-sand-400 mx-auto mb-3" />
+        <Trophy class="w-12 h-12 text-shell-400 mx-auto mb-3" />
         <p class="text-ocean-700 font-display font-bold text-xl mb-2">Regular Season Still in Progress</p>
         <p class="text-ocean-600/70">Playoff brackets will be generated once all regular season games are complete.</p>
         <a href="/leagues/standings/" class="inline-block mt-4 text-sm font-medium text-ocean-600 hover:text-ocean-800 underline underline-offset-2">View Current Standings →</a>
@@ -593,7 +593,7 @@ const playoffDays = [...new Set(ALL_DIVISIONS.filter(d => d.hasPlayoffs).map(d =
 
     const formatEl = document.createElement('div');
     formatEl.id = 'playoff-format-note';
-    formatEl.className = 'mb-6 rounded-2xl border border-sand-200 bg-white px-4 py-3 text-sm text-ocean-700';
+    formatEl.className = 'mb-6 rounded-2xl border border-sand-200 bg-surface px-4 py-3 text-sm text-ocean-700';
     formatEl.innerHTML = `
       <p class="font-semibold text-ocean-700">Playoff Match Format</p>
       <p class="mt-1 text-ocean-600">One court per division. 45-minute slots: <strong>6:30</strong>, <strong>7:15</strong>, <strong>8:00</strong>, <strong>8:45</strong>, <strong>9:30</strong>.</p>

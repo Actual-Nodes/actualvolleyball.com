@@ -21,7 +21,7 @@ import {
 
       <div class="mb-6 rounded-xl border border-sand-300 bg-sand-100/70 px-4 py-3 text-sm text-ocean-700">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="inline-flex items-center rounded-full border border-ocean-300 bg-white px-3 py-1 font-semibold text-ocean-700">
+          <span class="inline-flex items-center rounded-full border border-ocean-300 bg-surface px-3 py-1 font-semibold text-ocean-700">
             Showing {ACTIVE_SEASON_LABEL}
           </span>
           {UPCOMING_SEASON_LABEL && UPCOMING_SEASON_LABEL !== ACTIVE_SEASON_LABEL && (
@@ -57,7 +57,7 @@ import {
 
       <!-- Empty State -->
       <div id="scores-empty" class="text-center py-12 hidden">
-        <ClipboardList class="w-12 h-12 text-sand-400 mx-auto mb-3" />
+        <ClipboardList class="w-12 h-12 text-shell-400 mx-auto mb-3" />
         <p class="text-ocean-600/70">No recent scores found.</p>
         <button type="button" id="clear-filters" class="hidden mt-3 underline text-ocean-700">Clear filters</button>
       </div>
@@ -66,7 +66,7 @@ import {
       <div id="scores-container" class="space-y-8 hidden"></div>
 
       <!-- Tailwind safelist for dynamically rendered classes -->
-      <span class="hidden card p-4 sm:p-5 flex-col sm:flex-row sm:items-center sm:w-32 text-ocean-500 text-ocean-500/70 text-ocean-600 text-ocean-700 text-xs font-display font-bold text-lg min-w-0 truncate text-coral-500 hover:text-coral-600 hover:text-ocean-500"></span>
+      <span class="hidden card p-4 sm:p-5 flex-col sm:flex-row sm:items-center sm:w-32 text-ocean-500 text-ocean-500/70 text-ocean-600 text-ocean-700 text-xs font-display font-bold text-lg min-w-0 truncate text-flame-500 hover:text-flame-600 hover:text-ocean-500"></span>
 
     </div>
   </section>
@@ -219,7 +219,7 @@ import {
                       <span class="text-sm text-ocean-600">${escapeHtml(DIVISION_NAME[g.divisionId] || '')}</span>
                       <span class="text-ocean-400">·</span>
                       <span class="text-sm text-ocean-600">${escapeHtml(g.location.name)}</span>
-                      ${g.summaryUrl ? `<a href="${escapeHtml(safeUrl(g.summaryUrl))}" target="_blank" rel="noopener noreferrer" class="text-sm text-coral-500 hover:text-coral-600 font-medium transition-colors">Summary</a>` : ''}
+                      ${g.summaryUrl ? `<a href="${escapeHtml(safeUrl(g.summaryUrl))}" target="_blank" rel="noopener noreferrer" class="text-sm text-flame-500 hover:text-flame-600 font-medium transition-colors">Summary</a>` : ''}
                     </div>
                   </div>
                 </div>

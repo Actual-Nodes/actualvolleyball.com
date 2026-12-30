@@ -51,6 +51,7 @@ src/
 ├── components/
 │   ├── Header.astro         # Sticky nav with mobile menu & dropdown
 │   ├── Footer.astro         # 3-column footer with social links
+│   ├── ThemeToggle.astro    # Light and dark switch in the header (colors in global.css)
 │   ├── ChampionCard.astro   # Champion team card with R2 image support
 │   ├── LeagueCard.astro     # League info card with registration state CTA
 │   ├── SpotsCounter.astro   # "X of Y teams · Z spots left" placeholders

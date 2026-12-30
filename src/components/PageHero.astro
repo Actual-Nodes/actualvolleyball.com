@@ -14,7 +14,7 @@ interface Props {
 const { title, subtitle, class: className } = Astro.props;
 ---
 
-<section class:list={['bg-gradient-to-br from-ocean-600 to-ocean-800 text-white pt-20 md:pt-28', className]}>
+<section class:list={['bg-gradient-to-br from-deep-600 to-deep-800 text-white pt-20 md:pt-28', className]}>
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
     {Astro.slots.has('default') ? (
       <slot />

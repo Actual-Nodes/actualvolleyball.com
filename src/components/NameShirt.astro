@@ -53,7 +53,7 @@ const colors = PALETTE[index % PALETTE.length];
 ---
 
 <svg viewBox="16 40 358 340" class={className} aria-hidden="true" focusable="false">
-  <ShirtBody fill={colors.fill} collar={colors.collar} seams={colors.seams} />
+  <ShirtBody fill={colors.fill} collar={colors.collar} seams={colors.seams} line="var(--shirt-line)" />
   <g fill={colors.ink} font-family="'Montserrat Variable', Montserrat, sans-serif" text-anchor="middle">
     {lines.map((line, i) => {
       y += sizes[i] + (i ? GAP : 0);

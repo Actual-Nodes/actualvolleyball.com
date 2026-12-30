@@ -72,9 +72,9 @@ const dayOrder: Record<string, number> = { monday: 0, tuesday: 1, wednesday: 2, 
 const dayColors: Record<string, string> = {
   monday: 'bg-emerald-600',
   tuesday: 'bg-coral-500',
-  wednesday: 'bg-ocean-500',
+  wednesday: 'bg-deep-500',
   thursday: 'bg-sand-500',
-  other: 'bg-ocean-600',
+  other: 'bg-deep-600',
 };
 
 export function getDayFromName(name: string): string {

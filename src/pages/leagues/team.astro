@@ -56,7 +56,7 @@ import { ACTIVE_SEASON_LABEL } from '../../lib/seasonConfig';
 
       <!-- Empty State -->
       <div id="team-empty" class="text-center py-12 hidden">
-        <CalendarDays class="w-12 h-12 text-sand-400 mx-auto mb-3" />
+        <CalendarDays class="w-12 h-12 text-shell-400 mx-auto mb-3" />
         <p class="text-ocean-600/70">No games found.</p>
       </div>
 
@@ -64,7 +64,7 @@ import { ACTIVE_SEASON_LABEL } from '../../lib/seasonConfig';
       <div id="games-container" class="space-y-4 sm:space-y-8 hidden"></div>
 
       <!-- Tailwind safelist for dynamically rendered classes -->
-      <span class="hidden card border-l-4 border-l-ocean-600 bg-ocean-600 text-white px-2 py-0.5 rounded-full p-2 sm:p-5 p-4 flex flex-col sm:flex-row sm:hidden sm:inline-block sm:flex items-center sm:items-center sm:w-32 text-ocean-500 text-ocean-500/70 text-ocean-400 text-ocean-600 text-ocean-700 text-ocean-800 text-xs font-display font-normal font-bold font-semibold text-lg min-w-0 truncate text-coral-500 hover:text-coral-600 hover:text-ocean-700 gap-1.5 gap-2 sm:gap-3 mb-1 mt-1 space-y-1.5 sm:space-y-3"></span>
+      <span class="hidden card border-l-4 border-l-ocean-600 bg-deep-600 text-white px-2 py-0.5 rounded-full p-2 sm:p-5 p-4 flex flex-col sm:flex-row sm:hidden sm:inline-block sm:flex items-center sm:items-center sm:w-32 text-ocean-500 text-ocean-500/70 text-ocean-400 text-ocean-600 text-ocean-700 text-ocean-800 text-xs font-display font-normal font-bold font-semibold text-lg min-w-0 truncate text-flame-500 hover:text-flame-600 hover:text-ocean-700 gap-1.5 gap-2 sm:gap-3 mb-1 mt-1 space-y-1.5 sm:space-y-3"></span>
 
     </div>
   </section>
@@ -137,7 +137,7 @@ import { ACTIVE_SEASON_LABEL } from '../../lib/seasonConfig';
       btn.classList.toggle('bg-coral-500', saved);
       btn.classList.toggle('border-coral-500', saved);
       btn.classList.toggle('text-white', saved);
-      btn.classList.toggle('bg-white', !saved);
+      btn.classList.toggle('bg-surface', !saved);
       btn.classList.toggle('border-sand-300', !saved);
       btn.classList.toggle('text-ocean-700', !saved);
     };
@@ -267,10 +267,10 @@ import { ACTIVE_SEASON_LABEL } from '../../lib/seasonConfig';
               return `
                 <div class="card border-l-4 border-l-ocean-600 p-2 sm:p-5">
                   <div class="flex items-center gap-1.5 text-xs text-ocean-500 mb-1 sm:hidden">
-                    <span class="inline-block bg-ocean-600 text-white font-semibold px-2 py-0.5 rounded-full">${escapeHtml(g.time.split(' - ')[0])}</span>
+                    <span class="inline-block bg-deep-600 text-white font-semibold px-2 py-0.5 rounded-full">${escapeHtml(g.time.split(' - ')[0])}</span>
                     <a href="${escapeHtml(safeUrl(g.location.url))}" target="_blank" rel="noopener noreferrer"
                        class="hover:text-ocean-700 transition-colors">${escapeHtml(g.location.name.split(' - ')[0])}</a>
-                    ${g.summaryUrl ? `<span class="text-ocean-400">\u00b7</span><a href="${escapeHtml(safeUrl(g.summaryUrl))}" target="_blank" rel="noopener noreferrer" class="text-coral-500 hover:text-coral-600 font-semibold transition-colors">Summary</a>` : ''}
+                    ${g.summaryUrl ? `<span class="text-ocean-400">\u00b7</span><a href="${escapeHtml(safeUrl(g.summaryUrl))}" target="_blank" rel="noopener noreferrer" class="text-flame-500 hover:text-flame-600 font-semibold transition-colors">Summary</a>` : ''}
                   </div>
                   <div class="flex items-center gap-2 sm:gap-3">
                     <span class="hidden sm:inline-block text-sm font-medium text-ocean-500 sm:w-32 shrink-0">${escapeHtml(g.time.replace(' - ', ' \u2013 '))}</span>
@@ -284,7 +284,7 @@ import { ACTIVE_SEASON_LABEL } from '../../lib/seasonConfig';
                            class="text-sm text-ocean-500/70 hover:text-ocean-600 transition-colors">
                           ${escapeHtml(g.location.name)}
                         </a>
-                        ${g.summaryUrl ? `<a href="${escapeHtml(safeUrl(g.summaryUrl))}" target="_blank" rel="noopener noreferrer" class="text-sm text-coral-500 hover:text-coral-600 font-medium transition-colors">Summary</a>` : ''}
+                        ${g.summaryUrl ? `<a href="${escapeHtml(safeUrl(g.summaryUrl))}" target="_blank" rel="noopener noreferrer" class="text-sm text-flame-500 hover:text-flame-600 font-medium transition-colors">Summary</a>` : ''}
                       </div>
                     </div>
                   </div>

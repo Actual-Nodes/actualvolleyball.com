@@ -122,13 +122,13 @@ const handicapCount = (await getHandicapLevels()).reduce((sum, l) => sum + l.han
 
           <div class="card p-6 border-l-4 border-ocean-600">
             <div class="flex items-center gap-3 mb-2">
-              <span class="w-10 h-10 bg-ocean-600 rounded-full flex items-center justify-center text-white font-display font-bold">4</span>
+              <span class="w-10 h-10 bg-deep-600 rounded-full flex items-center justify-center text-white font-display font-bold">4</span>
               <h3 class="font-display font-bold text-xl text-ocean-600">Level 4: Tough Restrictions</h3>
             </div>
             <p class="text-ocean-700 leading-relaxed">The top level. Tough restrictions that take away your best weapons or flip how volleyball works. Examples: <em>no front-row attacks</em>, <em>no one on your team is allowed to jump</em>, or <em>only two touches to get the ball back over</em>.</p>
           </div>
         </div>
-        <a href="/leagues/shuffle-handicaps/" class="group mt-6 card p-6 md:p-8 flex flex-col sm:flex-row sm:items-center gap-4 bg-ocean-700 text-white hover:shadow-xl">
+        <a href="/leagues/shuffle-handicaps/" class="group mt-6 card p-6 md:p-8 flex flex-col sm:flex-row sm:items-center gap-4 bg-deep-700 text-white hover:shadow-xl">
           <Dices class="w-10 h-10 text-coral-400 shrink-0" />
           <div class="flex-1">
             <p class="font-display font-extrabold text-xl md:text-2xl">See all {handicapCount} handicaps</p>
@@ -192,7 +192,7 @@ const handicapCount = (await getHandicapLevels()).reduce((sum, l) => sum + l.han
       <!-- Baseline Rules -->
       <div class="mb-16">
         <h2 class="section-heading mb-6"><BookOpen class="w-6 h-6 inline-block mr-2 -mt-1 text-ocean-500" />Baseline Rules (All Levels)</h2>
-        <div class="bg-white rounded-2xl shadow-md p-6 md:p-8">
+        <div class="bg-surface rounded-2xl shadow-md p-6 md:p-8">
           <ul class="space-y-3">
             {[
               'No net touching or interference',

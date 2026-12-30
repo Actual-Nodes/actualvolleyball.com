@@ -18,6 +18,18 @@
   --color-coral-500: #BB4430;
   --color-coral-600: #A13926;
   --color-coral-700: #87301F;
+  /* Dark mode flips the ocean text colors. These keep their color in both themes. */
+  --color-deep-500: #64748B;
+  --color-deep-600: #4B5563;
+  --color-deep-700: #363133;
+  --color-deep-800: #231F20;
+  --color-shell-300: #DAD8D2;
+  --color-shell-400: #C2BFB8;
+  /* Cards and menus, and coral as text. These two change with the theme. */
+  --color-surface: #FFFFFF;
+  --color-flame-500: #BB4430;
+  --color-flame-600: #A13926;
+  --color-flame-700: #87301F;
   --radius-none: 0;
   --radius-sm: 1px;
   --radius: 2px;
@@ -34,6 +46,52 @@
 }
 
 @layer base {
+  :root {
+    /* Outline of the shirts on the vote page, so the black ones show on dark cards. */
+    --shirt-line: #231F20;
+    color-scheme: light;
+  }
+
+  /* Printed schedules stay black on white. */
+  @media screen {
+    [data-theme="dark"] {
+      --color-sand-50: #171415;
+      --color-sand-100: #231F20;
+      --color-sand-200: #332E2F;
+      --color-sand-300: #4A4445;
+      --color-sand-400: #6B6465;
+      --color-sand-500: #A5A29B;
+      --color-sand-600: #B9B6AF;
+      --color-ocean-500: #A3AEBF;
+      --color-ocean-600: #C4C9D1;
+      --color-ocean-700: #E0DEDA;
+      --color-ocean-800: #F7F6F3;
+      --color-ocean-900: #FFFFFF;
+      --color-surface: #231F20;
+      --color-flame-500: #EC8876;
+      --color-flame-600: #EC8876;
+      --color-flame-700: #F3A99B;
+      --shirt-line: #87847D;
+      color-scheme: dark;
+    }
+
+    /* The playoff brackets draw their own white cards, so they stay light. */
+    [data-theme="dark"] #brackets-container {
+      --color-sand-50: #F7F6F3;
+      --color-sand-100: #F0EEEA;
+      --color-sand-200: #E8E6E1;
+      --color-sand-300: #DAD8D2;
+      --color-sand-400: #C2BFB8;
+      --color-ocean-500: #64748B;
+      --color-ocean-600: #4B5563;
+      --color-ocean-700: #363133;
+      --color-ocean-800: #231F20;
+      --color-surface: #FFFFFF;
+      color: #231F20;
+      color-scheme: light;
+    }
+  }
+
   /* Preserve the v3 border and clickable control defaults. */
   *, ::before, ::after, ::backdrop, ::file-selector-button {
     border-color: var(--color-gray-200, currentColor);
@@ -79,7 +137,7 @@
   }
 
   .btn-secondary {
-    @apply inline-block bg-ocean-600 hover:bg-ocean-700 text-white font-bold
+    @apply inline-block bg-deep-600 hover:bg-deep-700 text-white font-bold
            py-3 px-8 rounded-lg transition-all duration-200
            shadow-md hover:shadow-lg;
   }
@@ -93,7 +151,7 @@
   }
 
   .card {
-    @apply bg-white rounded-2xl shadow-md hover:shadow-lg transition-shadow duration-200 overflow-hidden;
+    @apply bg-surface rounded-2xl shadow-md hover:shadow-lg transition-shadow duration-200 overflow-hidden;
   }
 
   .img-placeholder {
@@ -104,10 +162,10 @@
   /* Filter pills on the league pages (day, division, playoff night) */
   .tab-btn {
     @apply px-3 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors
-           bg-white text-ocean-600 border border-sand-300 hover:bg-sand-50;
+           bg-surface text-ocean-600 border border-sand-300 hover:bg-sand-50;
   }
 
   .tab-btn.active {
-    @apply bg-ocean-600 text-white border-ocean-600;
+    @apply bg-deep-600 text-white border-ocean-600;
   }
 }

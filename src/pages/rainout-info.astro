@@ -20,7 +20,7 @@ const { groups } = await getRuleSection(RAINOUTS);
         const no = group.id === 'will-not-play-in';
         if (!group.heading) {
           return (
-            <div class="bg-ocean-600/5 border-l-4 border-ocean-500 px-6 py-5 rounded-r-lg mb-12">
+            <div class="bg-deep-600/5 border-l-4 border-ocean-500 px-6 py-5 rounded-r-lg mb-12">
               {group.rules.map((parts) => <p class="text-ocean-800 text-lg font-semibold leading-relaxed"><RuleText parts={parts} /></p>)}
             </div>
           );
@@ -38,7 +38,7 @@ const { groups } = await getRuleSection(RAINOUTS);
         return (
           <div class="card p-6 md:p-8 mb-8">
             <div class="flex items-center gap-3 mb-4">
-              <span class:list={['w-10 h-10 rounded-full flex items-center justify-center text-white', yes ? 'bg-ocean-500' : 'bg-ocean-700']}><Badge class="w-5 h-5" /></span>
+              <span class:list={['w-10 h-10 rounded-full flex items-center justify-center text-white', yes ? 'bg-deep-500' : 'bg-deep-700']}><Badge class="w-5 h-5" /></span>
               <h2 class="font-display font-bold text-xl text-ocean-600">{group.heading}</h2>
             </div>
             <ul class="space-y-3">

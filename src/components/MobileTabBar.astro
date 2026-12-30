@@ -20,7 +20,7 @@ const isActive = (href: string) => (href === '/' ? currentPath === '/' : current
 
 <nav
   aria-label="Quick links"
-  class="lg:hidden print:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-sm border-t border-sand-200 pb-[env(safe-area-inset-bottom)]"
+  class="lg:hidden print:hidden fixed bottom-0 inset-x-0 z-50 bg-surface/95 backdrop-blur-sm border-t border-sand-200 pb-[env(safe-area-inset-bottom)]"
 >
   <ul class="grid grid-cols-5">
     {tabs.map(({ label, href, icon: Icon }) => (
@@ -32,7 +32,7 @@ const isActive = (href: string) => (href === '/' ? currentPath === '/' : current
             'relative flex flex-col items-center justify-center gap-0.5 h-14 text-[11px] font-semibold transition-colors',
             // Coral means "you are here": text plus a short bar along the top edge.
             isActive(href)
-              ? 'text-coral-600 before:absolute before:top-0 before:inset-x-5 before:h-0.5 before:rounded-full before:bg-coral-600'
+              ? 'text-flame-600 before:absolute before:top-0 before:inset-x-5 before:h-0.5 before:rounded-full before:bg-coral-600'
               : 'text-ocean-600 hover:text-ocean-800',
           ]}
         >
